@@ -1,0 +1,456 @@
+Sudoku
+Sudoku that explains why
+Learn
+Library
+New
+Undo
+Redo
+Erase
+Notes
+Hint
+Fill in notes
+Pause
+Resume
+Paused
+The clock is stopped too.
+Keep playing
+Close
+Review
+Share this puzzle
+Share current puzzle
+Show the solution and end
+Tap again to end this puzzle
+First
+Back
+Next
+Last
+My solve
+Model solve
+Settings
+Rules and controls
+Language
+Board
+Paper
+Chalkboard
+#o.check
+Flag mistakes right away
+Highlight row, column, box
+Highlight same digits
+Clear notes automatically
+Pick the digit first
+Show the clock
+Sound
+#rule1
+Every row, column and heavy-lined box holds each digit exactly once.
+Tap a cell, then a digit. Turn on Notes to write small candidates.
+A hint first shows only where to look. Tap again for the full reason. R3C5 means row 3, column 5.
+Diagonal: both long diagonals also hold each digit once. Killer: each dotted cage adds up to its corner number, with no repeats inside.
+Keyboard: arrows move, digits write, Shift+digit adds a note, N notes, H hint, Ctrl+Z undo.
+#k.
+Classic
+Diagonal
+Killer
+Regular sudoku with 1 to 9.
+A small board using only 1 to 6. Great with kids.
+Both long diagonals also hold 1 to 9 once.
+No starting digits. Solve from the cage sums.
+Level {n}: {s}
+#lv1
+First steps
+Beginner
+Easy
+Medium
+Advanced
+Skilled
+Hard
+Expert
+Master
+Legend
+Boxes are enough
+Rows and columns too
+Count the candidates
+Write and erase notes
+Pairs
+Triples and quads
+X-Wing, skyscraper, kite
+Wings, swordfish
+Long chains
+Try it and see
+#plays
+{n} solved
+Best {s}
+Daily puzzle
+Solved in {s}
+{n}-day streak
+#own
+Bring your own puzzle
+Copy one from a paper or book. It checks for a single solution and rates the level.
+From a photo
+Type it in
+Paste 81 digits, 0 or . for blanks
+Open
+#ph.wait
+Reading the photo…
+Couldn't find the grid. Take the photo from straight above with the whole grid in view.
+Read {n} digits. Compare with the photo and fix any wrong cells.
+Yellow cells are uncertain.
+Enter a puzzle
+Copy the printed digits onto the board. It checks for a single solution when you finish.
+Check and play
+Cancel
+#e.len
+It needs 81 digits. There are {n} now.
+Too few digits for a single solution.
+The same digit repeats in a row, column or box: {l}
+This board has no solution. Please check the digits.
+There is more than one solution. Check for a missing digit.
+There are no empty cells.
+Errors {n}
+#s.start
+Tap an empty cell and choose a digit.
+Pick a digit first, then tap the cells.
+{n} cells left.
+For hard puzzles, keep notes of the candidates.
+{d}: {n} left.
+{d}: all placed.
+This one was solved in {s}. Can you beat it?
+This puzzle is solved.
+#h.fix
+First fix the {d} in {c}. It doesn't match the solution.
+The notes in {c} are missing a digit that belongs there. "Fill in notes" will repair them.
+This is only where to look. Try to find it before checking why.
+Look here
+Show why
+Place it
+Erase from notes
+The blue cells are the reason. Write in the yellow cell.
+Write in the yellow cell.
+Green and blue are the reason. Red candidates can go.
+Put in the red digit and the blue ones follow, until it breaks.
+#f.win
+Solved!
+New record!
+{t}, {s}.
+No mistakes at all.
+Mistakes: {n}.
+Hints: {n}.
+The sender took {s}.
+Your best is {s}.
+#r.none
+You didn't fill any cells. Take a look at the model solve.
+Your slowest cells: {s}. Tap them below.
+{c} = {d}, {s}.
+That was a mistake.
+Placed with a hint.
+This cell only shows after erasing candidates.
+There was an easier cell at that moment.
+Solved with the easiest technique at each point, in {n} steps.
+Complete.
+Slow {s}
+Error
+#sh.text
+A level {n} sudoku.
+I took {s}.
+Link copied. Paste it to send.
+#b.list
+Your puzzles
+Nothing yet. When you switch puzzles, unfinished ones stay here.
+own puzzle
+Ended with the solution
+Solved, {s}
+{n} left, {s}
+My records
+Level
+Solved
+Best
+Average
+Perfect
+Solve your first puzzle to start a record.
+#w.title
+Techniques to practice
+After a few puzzles, this shows the techniques that slow you down.
+{n} hints, {s} per cell
+Practice
+Add to Home Screen
+In Safari, tap Share, then "Add to Home Screen".
+In the Chrome menu (⋮), choose "Add to Home screen".
+Click the install button at the right of the address bar.
+#m
+Together
+Play together
+My name
+Guest
+Play with whoever opens this link. No sign-up. Scan the code to open it.
+Copy link
+Send
+Join
+Leave
+Invite
+#m.race
+Race
+Share one board
+Same puzzle, separate boards. First to finish wins.
+Fill one board together. Everyone sees each digit at once.
+Connecting…
+The connection isn't working. Try another network. Still trying.
+Waiting for someone. Send the link with Invite.
+{n} people here. Choose "New" and it opens for everyone.
+{n} people playing together.
+me
+Away
+{s} finished!
+Let's play sudoku together
+#u.r
+Row {n}
+Column {n}
+Box {n}
+Diagonal ↘
+Diagonal ↙
+{n}s
+{n}m
+#q.fs
+Last cell
+Hidden single in a box
+Hidden single in a line
+Naked single
+Cage combinations
+Rule of 45
+Pointing pair
+Claiming pair
+Naked pair
+Hidden pair
+Naked triple
+Hidden triple
+Naked quad
+Hidden quad
+#q.xw
+X-Wing
+Skyscraper
+Two-string kite
+XY-Wing
+XYZ-Wing
+W-Wing
+Swordfish
+Unique rectangle
+Jellyfish
+BUG+1
+X-Chain
+XY-Chain
+Alternating chain
+Forcing contradiction
+Solution check
+#n.fs
+{u} has only one empty cell.
+{u} has one empty cell. The missing digit is {d}.
+{u}: find the place for {d}.
+{u}: {c} is the only cell that can take {d}.
+Every other empty cell already sees a {d}.
+The other empty cells see a {d}, or {d} was ruled out earlier.
+{c}: count which digits can still go here.
+{c} can only be {d}.
+All the other digits already appear in its row, column or box.
+The other digits already appear or were ruled out earlier.
+#n.kc
+The cage {l} adds up to {n}. Which digits can make that?
+The cage {l} adds up to {n}. The only combinations are {s}, so no other digit fits.
+The cage {l} adds up to {n}. Given the candidates around it, some digits can never reach that sum.
+Every row, column and box adds up to 45. Subtract the cages in {w}.
+{w}: the total is {n}. Take away the cages that lie fully inside, and {l} must add up to {s}.
+{w}: the total is {n}. Take it from the sum of all cages touching it, and the part sticking out, {l}, is {s}.
+#n.lk
+{u}: see where the places for {d} bunch together.
+{u}: {d} can only go in {l}, and those cells all lie in {u2}. So the other cells of {u2} can't be {d}.
+{u}: find two cells with the same two candidates.
+{u}: find {n} cells that share only {n} candidates in total.
+{u}: {l} can only hold {D}. These {n} cells use up those digits, so any other cell that sees them all can't have them.
+{u}: find {n} digits that fit only in the same {n} cells.
+{u}: {D} can only go in {l}. {n} digits fill {n} cells, so nothing else fits there.
+#n.fr
+Look only at {d}. In {n} rows, its places fall in the same columns.
+Look only at {d}. In {n} columns, its places fall in the same rows.
+{w}: every {d} falls inside {w2}. They take one each, so the other cells of {w2} can't be {d}.
+Look only at {d}. Two parallel lines have just two places for it.
+Look only at {d}. One row and one column have just two places for it.
+{d} has two places in {u} ({l}) and two in {u2} ({l2}). {c} and {c2} see each other, so they can't both be {d}. So {c3} or {c4} at the far ends must be {d}.
+#n.xy
+{c} has just two candidates. Check the two-candidate cells it sees.
+If {c} is {d}, {c2} is {d3}. If {c} is {d2}, {c3} is {d3}. Either way one of them is {d3}, so a cell that sees both can't be {d3}.
+Compare the three candidates in {c} with the two-candidate cells it sees.
+If {c} is {d}, {c2} is {d3}. If it is {d2}, {c3} is {d3}. Otherwise {c} itself is {d3}. A cell that sees all three can't be {d3}.
+Two cells have only {D}. Link them through {d}.
+{u}: {d} is in one of {l}. So {c} and {c2} can't both be {d}, and at least one is {d2}. A cell that sees both can't be {d2}.
+#n.ur
+Look for four cells forming a rectangle across two boxes. Three have the same candidates.
+Three of the four rectangle cells have only {D}. If {c} did too, the digits could swap and give two solutions. There is only one.
+Almost every empty cell has two candidates. Find the one with three.
+Except for {c}, every cell has two candidates and each digit appears twice per line. Anything but {d} here would leave more than one solution.
+#n.sc
+Look only at {d} and link the lines that have two places.
+Step across the two-candidate cells like stepping stones.
+Follow what happens if {c} is not {d}.
+If {c} is not {d}: {p}.
+Even then it ends up as {d}, so {c} is {d}.
+So at least one of the two ends is true: {c} = {d} or {c2} = {d2}.
+#n.try
+Suppose {c} is {d} and follow the obvious cells.
+Put {d} in {c} and {n} cells follow, until nothing fits in {c2}.
+Put {d} in {c} and {n} cells follow, until {u} has no place for {d2}.
+So {c} is not {d}.
+{c} needs the branches followed to the end.
+No known technique settles this in one step. Solved to the end, {c} is {d}.
+#l.title
+Sudoku lessons
+Learn by solving on the board, from your first cell to the chains experts use.
+Back to my puzzle
+Practice by technique
+Easier techniques are already used up here. Find this one to move on.
+List
+Start learning: {s}
+Continue: {s}
+You finished every lesson
+#l.stat
+Lessons {s}, puzzles {t}
+Done
+Retry missed puzzles ({n})
+From level {n}
+You finished this lesson.
+You solved the whole set.
+Next lesson: {s}
+Finish
+Skip
+Show answer
+Correct.
+#l.game
+Play level {n}
+You can skip this and come back later.
+You have solved level {n} before. Play it again if you like.
+Technique: {s}. Find one candidate you can erase. Tap the cell, then the digit.
+Find one cell you can fill for certain and write the digit.
+#l.pick
+Tap a cell, then {d}.
+Choose an empty cell.
+{c} is {d}, but this board doesn't prove it yet. Find a cell with a clear reason.
+{d} doesn't go in {c}.
+{c} has no candidate {d}.
+Don't erase {d} from {c}. It's the answer.
+You can erase that, but by "{s}". Here, look for "{t}".
+There is no reason yet to erase {d} from {c}.
+#sk.celadon
+Celadon
+Dancheong
+Patchwork wrap
+Sashiko
+Blue porcelain
+Block print
+Batik
+Kilim
+Zellige
+Papyrus
+Marble
+Mosaic
+Azulejo
+Tartan
+Nordic knit
+Kente
+Denim
+Papel picado
+Khokhloma
+Tapa cloth
+#k.pic
+Pictures 4×4
+Fill the board so no animal repeats in a row, column or box. No numbers needed.
+Use animals instead of digits
+Have you played sudoku before?
+First time
+A little
+I'm good at it
+Next puzzle: {s}
+Well solved, so the next one is a level up.
+The next one is a little easier.
+Time
+Recent times at this level
+Share as picture
+This cage adds up to {n}. Combinations left: {s}
+This cage adds up to {n}. {m} combinations left.
+{n} cells selected. Choose a digit to note it in all of them.
+Vibration
+Move my records
+Save your records to a file, or load one from another device to merge them.
+Save to file
+Load file
+Records merged.
+This isn't a sudoku record file.
+A different board every day
+Swipe across the board to select several cells and note them at once. On a keyboard, use Shift+arrows.
+#home
+Home
+Menu
+Records
+Choose a puzzle
+Display and sound
+How you play
+Your records
+About
+Larger digits and notes
+Privacy policy
+Open source notices
+Your records stay on this device. No ads, no tracking.
+Erase all records
+Tap again to erase everything. This can't be undone.
+Solved
+Streak
+Time played
+{n} d
+My own
+Version
+Start
+#course
+Your first solves
+Learn the rules and fill cells one by one, without notes.
+Rules and the first cell
+Fill the empty cells with 1 to 9. Every row, every column and every heavy-lined 3×3 box holds each digit exactly once. There is no arithmetic.
+You never need to guess. A good puzzle has one solution, and some cell can always be worked out. When you get stuck, a hint shows where to look and why.
+The easiest way in is to pick one digit and look at one box.
+Pick a digit and check each empty cell in the box. If the digit is already in the same row or column, it can't go there.
+Rule out cells until one is left. That's the answer.
+Start with digits that already appear often. The small number under each key is how many are left.
+When the boxes give nothing more, do the same with rows and columns.
+Go through the empty cells of the line, checking the box and the crossing line of each one.
+Now turn it around. Pick one cell and count which digits could go there.
+If eight digits already show in its row, column and box, the ninth is the answer. Look where nearly full lines cross.
+Everything here can be solved with what you've learned. Using hints is fine.
+Writing and erasing candidates
+Time for notes. Instead of placing digits, you rule them out.
+From here on, write the possible digits, the candidates, small in each cell. Turn on Notes, or use "Fill in notes" to do it at once. Keep erasing and some cells will be left with one.
+If a digit's places in a box all lie on one line, you don't know the exact cell, but you know the box supplies that line's digit.
+The same idea reversed: all places in a line lie inside one box.
+If two cells in a line or box have the same two candidates, those cells share the two digits.
+One more, on another board.
+This time look at digits, not cells. If two digits fit only in the same two cells, every other candidate in those cells is false.
+It's called hidden because other candidates cover it up.
+Three cells that hold only three digits between them work the same way. Each cell doesn't need all three.
+There are hidden triples too: three digits that fit only in three cells.
+Pairs are enough to solve this one. Try starting with "Fill in notes".
+One digit across the board
+Look at a single digit and distant lines turn out to be linked.
+Look at one digit. If two rows have it only in the same two columns, those rows take one column each.
+The placement is one of two diagonals, which is where the X comes from.
+Two lines have two places each, and only one end lines up, like two buildings of different heights.
+Both can't be at the aligned end, so at least one far end is true.
+A row and a column with two places each meet inside one box.
+An X-Wing with three lines. All the places in three lines fit inside three crossing lines.
+Linking two-candidate cells
+A cell with two candidates is one or the other, which makes it the best clue.
+Three two-candidate cells share three digits in turn. The middle cell sees the other two.
+Another board. Follow how the result is the same whichever the middle cell is.
+Here the middle cell has all three candidates. Only cells that see all three can be cleared.
+Two matching cells are far apart, and the two places of one digit build a bridge between them.
+This uses the promise of a single solution. If four cells had only the same two candidates, they could swap, giving two solutions.
+That can't happen, so the fourth cell is neither of the two digits.
+Following long chains
+String together "if not" steps to tie two distant cells.
+A longer skyscraper or kite. Alternate lines with two places (solid) and cells that see each other (dashed).
+If it starts and ends with a solid link, at least one end must be true.
+Walk across two-candidate cells like stepping stones. Once one is settled, so is the next.
+Link two-place lines and two-candidate cells freely. Almost every technique so far is contained in this one.
+Wings and a swordfish come up here. If you're stuck, tap Hint once to see only where to look, then find it yourself.

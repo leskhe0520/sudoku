@@ -1,0 +1,456 @@
+Sudoku
+Sudoku giải thích lý do
+Bài học
+Kho đề
+Đề mới
+Hoàn tác
+Làm lại
+Xóa
+Ghi chú
+Gợi ý
+Điền hết ghi chú
+Tạm dừng
+Tiếp tục
+Đang tạm dừng
+Đồng hồ cũng dừng.
+Chơi tiếp
+Đóng
+Xem lại
+Gửi đề này
+Gửi đề đang chơi
+Xem lời giải và kết thúc
+Chạm lần nữa để kết thúc
+Đầu
+Trước
+Sau
+Cuối
+Cách tôi giải
+Lời giải mẫu
+Cài đặt
+Luật và thao tác
+Ngôn ngữ
+Bàn
+Giấy
+Bảng đen
+#o.check
+Báo lỗi ngay
+Tô hàng, cột, khối
+Tô số giống nhau
+Tự xóa ghi chú
+Chọn số trước
+Hiện đồng hồ
+Âm thanh
+#rule1
+Mỗi hàng, mỗi cột và mỗi khối viền đậm chứa mỗi số đúng một lần.
+Chạm ô rồi chạm số. Bật Ghi chú để viết các số khả dĩ cỡ nhỏ.
+Gợi ý trước hết chỉ cho biết nhìn vào đâu. Chạm lần nữa để xem lý do. R3C5 là hàng 3, cột 5.
+Đường chéo: hai đường chéo cũng chứa mỗi số một lần. Killer: tổng mỗi khung nét đứt bằng số ở góc, trong khung không lặp số.
+Bàn phím: mũi tên di chuyển, phím số để điền, Shift+số ghi chú, N bật ghi chú, H gợi ý, Ctrl+Z hoàn tác.
+#k.
+Cơ bản
+Đường chéo
+Killer
+Sudoku thường từ 1 đến 9.
+Bàn nhỏ chỉ dùng 1 đến 6. Hợp chơi cùng trẻ.
+Hai đường chéo cũng có đủ 1 đến 9.
+Không có số cho sẵn. Giải dựa vào các tổng.
+Cấp {n}: {s}
+#lv1
+Bước đầu
+Nhập môn
+Dễ
+Vừa
+Khá
+Giỏi
+Khó
+Chuyên gia
+Bậc thầy
+Huyền thoại
+Chỉ cần nhìn khối
+Nhìn cả hàng và cột
+Đếm số khả dĩ
+Ghi rồi xóa dần
+Cặp đôi
+Bộ ba, bộ bốn
+X-Wing, tòa nhà, cánh diều
+Các loại cánh, cá kiếm
+Chuỗi dài
+Thử rồi suy luận
+#plays
+Đã giải {n}
+Nhanh nhất {s}
+Đề hôm nay
+Giải trong {s}
+{n} ngày liền
+#own
+Đưa đề của bạn vào
+Chép đề từ báo hoặc sách. Trò chơi kiểm tra đáp án có duy nhất không và xếp cấp.
+Từ ảnh chụp
+Tự nhập
+Dán 81 chữ số, ô trống là 0 hoặc dấu chấm
+Mở
+#ph.wait
+Đang đọc ảnh…
+Không tìm thấy bàn. Hãy chụp thẳng từ trên xuống, lấy trọn bàn.
+Đã đọc {n} số. So với ảnh và sửa ô sai.
+Ô vàng chưa chắc chắn.
+Nhập đề
+Chép các số lên bàn. Khi xong, trò chơi kiểm tra đáp án có duy nhất không.
+Kiểm tra và chơi
+Hủy
+#e.len
+Cần 81 chữ số. Hiện có {n}.
+Quá ít số để có đáp án duy nhất.
+Có số lặp trong cùng hàng, cột hoặc khối: {l}
+Bàn này không có đáp án. Hãy kiểm tra các số.
+Có nhiều hơn một đáp án. Xem có thiếu số nào không.
+Không có ô trống.
+Sai {n}
+#s.start
+Chạm một ô trống rồi chọn số.
+Chọn số trước, rồi chạm các ô.
+Còn {n} ô.
+Đề khó nên ghi chú các số khả dĩ.
+{d}: còn {n}.
+{d}: đã đủ.
+Đề này được giải trong {s}. Bạn vượt được không?
+Đề này đã giải xong.
+#h.fix
+Hãy sửa số {d} ở {c} trước. Số này không khớp đáp án.
+Ghi chú ở {c} thiếu một số cần có. “Điền hết ghi chú” sẽ sửa.
+Đây chỉ là chỗ cần nhìn. Thử tự tìm trước khi xem lý do.
+Nhìn vào đây
+Xem lý do
+Điền vào
+Xóa khỏi ghi chú
+Các ô xanh là lý do. Điền vào ô vàng.
+Điền vào ô vàng.
+Xanh lá và xanh dương là lý do. Số đỏ có thể xóa.
+Đặt số đỏ thì các số xanh lần lượt theo sau, cho đến khi bế tắc.
+#f.win
+Đã giải xong!
+Kỷ lục mới!
+{t}, {s}.
+Không sai lần nào.
+Sai: {n}.
+Gợi ý: {n}.
+Người gửi mất {s}.
+Kỷ lục của bạn là {s}.
+#r.none
+Bạn chưa tự điền ô nào. Hãy xem lời giải mẫu.
+Các ô lâu nhất: {s}. Chạm vào chúng bên dưới.
+{c} = {d}, {s}.
+Đó là số sai.
+Điền nhờ gợi ý.
+Phải xóa bớt số khả dĩ mới thấy được ô này.
+Lúc đó có một ô dễ hơn.
+Luôn giải bằng kỹ thuật dễ nhất, tổng cộng {n} bước.
+Hoàn thành.
+Lâu {s}
+Sai
+#sh.text
+Một đề sudoku cấp {n}.
+Tôi mất {s}.
+Đã chép liên kết. Dán để gửi đi.
+#b.list
+Đề đang chơi và đã giải
+Chưa có gì. Khi đổi đề, bàn dang dở sẽ nằm ở đây.
+đề tự nhập
+Kết thúc bằng lời giải
+Đã giải, {s}
+Còn {n} ô, {s}
+Thành tích
+Cấp
+Đã giải
+Nhanh nhất
+Trung bình
+Hoàn hảo
+Giải đề đầu tiên để bắt đầu.
+#w.title
+Kỹ thuật nên luyện
+Sau vài đề, ở đây sẽ hiện các kỹ thuật bạn hay vướng.
+{n} gợi ý, {s} mỗi ô
+Luyện tập
+Thêm vào màn hình chính
+Trong Safari, chạm Chia sẻ rồi “Thêm vào MH chính”.
+Trong menu Chrome (⋮), chọn “Thêm vào màn hình chính”.
+Bấm nút cài đặt bên phải thanh địa chỉ.
+#m
+Cùng chơi
+Chơi cùng nhau
+Tên tôi
+Khách
+Chơi với người mở liên kết này. Không cần đăng ký. Quét mã để mở.
+Chép liên kết
+Gửi
+Vào
+Rời đi
+Mời
+#m.race
+Đua
+Chung một bàn
+Cùng một đề, mỗi người một bàn. Ai xong trước thắng.
+Cùng điền một bàn. Mọi người thấy ngay từng số.
+Đang kết nối…
+Kết nối chưa được. Thử mạng khác. Vẫn đang thử lại.
+Đang chờ người khác. Gửi liên kết bằng nút Mời.
+Có {n} người. Chọn “Đề mới” sẽ mở cho tất cả.
+{n} người đang chơi cùng.
+tôi
+Vắng mặt
+{s} đã xong!
+Cùng chơi sudoku nhé
+#u.r
+Hàng {n}
+Cột {n}
+Khối {n}
+Chéo ↘
+Chéo ↙
+{n} giây
+{n} phút
+#q.fs
+Ô cuối cùng
+Chỗ duy nhất trong khối
+Chỗ duy nhất trong hàng, cột
+Số khả dĩ duy nhất
+Tổ hợp khung
+Quy tắc 45
+Từ khối ra hàng
+Từ hàng vào khối
+Cặp đôi hiện
+Cặp đôi ẩn
+Bộ ba hiện
+Bộ ba ẩn
+Bộ bốn hiện
+Bộ bốn ẩn
+#q.xw
+X-Wing
+Tòa nhà cao tầng
+Cánh diều
+XY-Wing
+XYZ-Wing
+W-Wing
+Cá kiếm
+Chữ nhật duy nhất
+Con sứa
+BUG+1
+Chuỗi X
+Chuỗi XY
+Chuỗi luân phiên
+Phản chứng
+Xem đáp án
+#n.fs
+{u}: chỉ còn một ô trống.
+{u}: còn một ô trống. Số còn thiếu là {d}.
+{u}: tìm chỗ cho số {d}.
+{u}: chỉ {c} đặt được số {d}.
+Các ô trống khác đều đã thấy một số {d}.
+Các ô khác thấy số {d}, hoặc {d} đã bị loại trước đó.
+{c}: đếm xem còn đặt được những số nào.
+{c} chỉ có thể là {d}.
+Các số khác đều đã có trong hàng, cột hoặc khối.
+Các số khác đã có hoặc đã bị loại trước đó.
+#n.kc
+Khung {l} có tổng {n}. Những số nào tạo được tổng đó?
+Khung {l} có tổng {n}. Chỉ có các tổ hợp {s}, số khác không hợp.
+Khung {l} có tổng {n}. Xét số khả dĩ xung quanh, có những số không bao giờ đạt tổng đó.
+Mỗi hàng, cột, khối có tổng 45. Hãy trừ các khung ở {w}.
+{w}: tổng là {n}. Bỏ các khung nằm trọn bên trong thì {l} có tổng {s}.
+{w}: tổng là {n}. Lấy tổng các khung chạm vào trừ đi, phần thò ra ngoài {l} là {s}.
+#n.lk
+{u}: xem các chỗ của số {d} tập trung ở đâu.
+{u}: số {d} chỉ đặt được ở {l}, và chúng đều nằm trong {u2}. Các ô khác của {u2} không thể là {d}.
+{u}: tìm hai ô có cùng hai số khả dĩ.
+{u}: tìm {n} ô mà gộp lại chỉ có {n} số khả dĩ.
+{u}: {l} chỉ nhận {D}. {n} ô này dùng hết các số đó, nên ô khác thấy tất cả chúng thì không thể có.
+{u}: tìm {n} số chỉ đặt được vào cùng {n} ô.
+{u}: {D} chỉ đặt được ở {l}. {n} số lấp đầy {n} ô, số khác không vào được.
+#n.fr
+Chỉ nhìn số {d}. Ở {n} hàng, các chỗ của nó rơi vào cùng những cột.
+Chỉ nhìn số {d}. Ở {n} cột, các chỗ của nó rơi vào cùng những hàng.
+{w}: mọi số {d} đều nằm trong {w2}. Mỗi đường nhận một, nên các ô khác của {w2} không thể là {d}.
+Chỉ nhìn số {d}. Có hai đường song song chỉ có hai chỗ.
+Chỉ nhìn số {d}. Có một hàng và một cột chỉ có hai chỗ.
+Số {d} có hai chỗ ở {u} ({l}) và hai chỗ ở {u2} ({l2}). {c} và {c2} thấy nhau nên không thể cùng là {d}. Vậy {c3} hoặc {c4} ở đầu kia là {d}.
+#n.xy
+{c} chỉ có hai số khả dĩ. Xem các ô hai số khả dĩ mà nó thấy.
+Nếu {c} là {d} thì {c2} là {d3}. Nếu {c} là {d2} thì {c3} là {d3}. Một trong hai là {d3}, nên ô thấy cả hai không thể là {d3}.
+So ba số khả dĩ của {c} với các ô hai số khả dĩ mà nó thấy.
+Nếu {c} là {d} thì {c2} là {d3}. Nếu là {d2} thì {c3} là {d3}. Còn không thì chính {c} là {d3}. Ô thấy cả ba không thể là {d3}.
+Có hai ô chỉ gồm {D}. Nối chúng qua số {d}.
+{u}: số {d} ở một trong {l}. Vậy {c} và {c2} không thể cùng là {d}, ít nhất một ô là {d2}. Ô thấy cả hai không thể là {d2}.
+#n.ur
+Tìm bốn ô thành hình chữ nhật trên hai khối. Ba ô có số khả dĩ giống nhau.
+Ba trong bốn ô chỉ có {D}. Nếu {c} cũng vậy thì hai số đổi chỗ được và có hai đáp án. Nhưng chỉ có một.
+Hầu hết ô trống có hai số khả dĩ. Tìm ô có ba.
+Trừ {c}, ô nào cũng có hai số khả dĩ và mỗi số xuất hiện hai lần trên mỗi đường. Nếu ở đây không phải {d}, đáp án sẽ không duy nhất.
+#n.sc
+Chỉ nhìn số {d} và nối các đường có hai chỗ.
+Bước qua các ô hai số khả dĩ như bước trên đá qua suối.
+Theo xem điều gì xảy ra nếu {c} không phải {d}.
+Nếu {c} không phải {d}: {p}.
+Rốt cuộc vẫn thành {d}, nên {c} là {d}.
+Vậy ít nhất một trong hai đầu đúng: {c} = {d} hoặc {c2} = {d2}.
+#n.try
+Giả sử {c} là {d} và theo các ô hiển nhiên.
+Đặt {d} vào {c} thì {n} ô lần lượt được xác định, đến khi {c2} không còn số nào.
+Đặt {d} vào {c} thì {n} ô lần lượt được xác định, đến khi {u} không còn chỗ cho {d2}.
+Vậy {c} không phải {d}.
+{c} chỉ xác định được khi theo từng nhánh đến cùng.
+Không kỹ thuật đã biết nào giải ngay được chỗ này. Giải đến cùng thì {c} là {d}.
+#l.title
+Bài học sudoku
+Học bằng cách giải ngay trên bàn, từ ô đầu tiên đến các chuỗi của cao thủ.
+Về đề đang chơi
+Bài tập theo kỹ thuật
+Các kỹ thuật dễ hơn đã dùng hết. Hãy tìm kỹ thuật này để đi tiếp.
+Danh sách
+Bắt đầu học: {s}
+Học tiếp: {s}
+Bạn đã học hết các bài
+#l.stat
+Bài học {s}, bài tập {t}
+Xong
+Làm lại bài sai ({n})
+Từ cấp {n}
+Bạn đã học xong bài này.
+Bạn đã giải hết bộ này.
+Bài tiếp: {s}
+Kết thúc
+Bỏ qua
+Xem đáp án
+Chính xác.
+#l.game
+Chơi cấp {n}
+Có thể bỏ qua và quay lại sau.
+Bạn đã từng giải cấp {n}. Chơi lại cũng được.
+Kỹ thuật: {s}. Tìm một số khả dĩ có thể xóa. Chạm ô rồi chạm số đó.
+Tìm một ô chắc chắn và điền số.
+#l.pick
+Chạm một ô, rồi chạm {d}.
+Hãy chọn ô trống.
+{c} đúng là {d}, nhưng bàn này chưa chứng minh được. Hãy tìm ô có lý do rõ ràng.
+Số {d} không vào được {c}.
+{c} không có số khả dĩ {d}.
+Đừng xóa {d} khỏi {c}. Đó là đáp án.
+Xóa được, nhưng nhờ “{s}”. Ở đây hãy tìm “{t}”.
+Chưa có lý do để xóa {d} khỏi {c}.
+#sk.celadon
+Men ngọc
+Đan thanh
+Vải ghép Hàn Quốc
+Sashiko
+Sứ hoa lam
+In khắc gỗ
+Batik
+Kilim
+Gạch zellige
+Giấy cói
+Cẩm thạch
+Khảm đá
+Gạch azulejo
+Tartan
+Len Bắc Âu
+Kente
+Vải bò
+Papel picado
+Khokhloma
+Vải tapa
+#k.pic
+Hình 4×4
+Điền sao cho không con vật nào lặp trong hàng, cột hay khối. Không cần biết số.
+Dùng hình con vật thay số
+Bạn đã chơi sudoku chưa?
+Lần đầu
+Chơi chút ít
+Chơi giỏi
+Đề tiếp: {s}
+Giải rất tốt, đề sau tăng một cấp.
+Đề sau sẽ dễ hơn một chút.
+Thời gian
+Thời gian gần đây ở cấp này
+Gửi hình
+Khung này có tổng {n}. Tổ hợp còn lại: {s}
+Khung này có tổng {n}. Còn {m} tổ hợp.
+Đã chọn {n} ô. Chạm một số để ghi chú vào tất cả.
+Rung
+Chuyển thành tích
+Lưu thành tích ra tệp, hoặc mở tệp từ máy khác để gộp lại.
+Lưu ra tệp
+Mở tệp
+Đã gộp thành tích.
+Đây không phải tệp thành tích sudoku.
+Mỗi ngày một bàn khác
+Vuốt trên bàn để chọn nhiều ô và ghi chú cùng lúc. Bàn phím: Shift+mũi tên.
+#home
+Trang chủ
+Menu
+Thành tích
+Chọn đề
+Màn hình và âm thanh
+Cách chơi
+Quản lý thành tích
+Thông tin
+Số và ghi chú lớn hơn
+Chính sách riêng tư
+Giấy phép nguồn mở
+Thành tích chỉ lưu trên máy này. Không quảng cáo, không theo dõi.
+Xóa hết thành tích
+Chạm lần nữa để xóa hết. Không thể khôi phục.
+Đã giải
+Liên tiếp
+Thời gian chơi
+{n} ngày
+Đề của tôi
+Phiên bản
+Bắt đầu
+#course
+Những bước đầu
+Học luật và điền từng ô, chưa cần ghi chú.
+Luật chơi và ô đầu tiên
+Điền 1 đến 9 vào các ô trống. Mỗi hàng, mỗi cột và mỗi khối 3×3 viền đậm chứa mỗi số đúng một lần. Không cần tính toán.
+Không cần đoán. Đề hay chỉ có một đáp án, và luôn có ô suy ra được. Khi bí, gợi ý cho biết nhìn vào đâu và vì sao.
+Cách dễ nhất là chọn một số và nhìn một khối.
+Chọn một số và xét từng ô trống trong khối. Nếu số đó đã có trong cùng hàng hoặc cột thì không đặt được.
+Loại dần đến khi còn một ô. Đó là đáp án.
+Bắt đầu từ các số đã xuất hiện nhiều. Số nhỏ dưới mỗi phím là số lượng còn lại.
+Khi các khối không cho thêm gì, làm tương tự với hàng và cột.
+Lần lượt xét các ô trống của đường đó, xem khối và đường cắt ngang của từng ô.
+Giờ làm ngược lại: chọn một ô và đếm những số đặt được.
+Nếu hàng, cột và khối đã có tám số thì số còn lại là đáp án. Hãy nhìn chỗ các đường gần đầy giao nhau.
+Chỉ cần những gì đã học là giải được. Dùng gợi ý cũng không sao.
+Ghi và xóa số khả dĩ
+Bắt đầu ghi chú. Thay vì điền số, ta loại những số không thể.
+Từ đây, viết nhỏ các số khả dĩ vào từng ô. Bật Ghi chú, hoặc dùng “Điền hết ghi chú” để làm một lần. Xóa dần sẽ có ô chỉ còn một số.
+Nếu các chỗ của một số trong khối nằm trên cùng một đường, tuy chưa biết ô nào nhưng số đó của đường ấy chắc chắn ở đây.
+Cũng ý đó nhưng ngược lại: mọi chỗ trên một đường nằm trong cùng một khối.
+Nếu hai ô trong một đường hoặc khối có cùng hai số khả dĩ, hai ô đó chia nhau hai số ấy.
+Xem lại lần nữa trên bàn khác.
+Lần này nhìn số chứ không nhìn ô. Nếu hai số chỉ đặt được vào cùng hai ô, các số khả dĩ khác ở đó đều sai.
+Gọi là ẩn vì các số khả dĩ khác che mất nó.
+Ba ô gộp lại chỉ có ba số cũng vậy. Không cần ô nào cũng có đủ ba.
+Cũng có bộ ba ẩn: ba số chỉ đặt được vào ba ô.
+Chỉ cần cặp đôi là giải được. Thử bắt đầu bằng “Điền hết ghi chú”.
+Một số trên cả bàn
+Chỉ nhìn một số, các đường xa nhau hóa ra có liên hệ.
+Nhìn một số. Nếu ở hai hàng nó chỉ đặt được vào cùng hai cột, mỗi hàng nhận một cột.
+Vị trí đi theo một trong hai đường chéo, vì thế gọi là X.
+Hai đường, mỗi đường có hai chỗ và chỉ một đầu thẳng nhau, như hai tòa nhà cao thấp khác nhau.
+Phía thẳng nhau không thể chứa cả hai, nên ít nhất một đầu kia đúng.
+Một hàng và một cột, mỗi bên hai chỗ, gặp nhau trong cùng một khối.
+X-Wing mở rộng ra ba đường. Mọi chỗ của ba đường nằm gọn trong ba đường cắt ngang.
+Nối các ô hai số khả dĩ
+Ô có hai số khả dĩ thì không số này là số kia, nên là manh mối tốt nhất.
+Ba ô hai số khả dĩ lần lượt chia nhau ba số. Ô giữa thấy hai ô còn lại.
+Bàn khác. Hãy xem kết quả vẫn như nhau dù ô giữa là số nào.
+Ở đây ô giữa có đủ ba số khả dĩ. Chỉ xóa được ở ô thấy cả ba.
+Hai ô giống nhau nằm xa nhau, và hai chỗ của một số bắc cầu giữa chúng.
+Dựa vào lời hứa đáp án duy nhất. Nếu bốn ô chỉ có cùng hai số khả dĩ thì đổi chỗ được, thành hai đáp án.
+Điều đó không thể xảy ra, nên ô thứ tư không phải hai số ấy.
+Theo những chuỗi dài
+Nối các bước “nếu không” để liên kết hai ô xa nhau.
+Tòa nhà hay cánh diều kéo dài. Xen kẽ đường có hai chỗ (nét liền) và ô thấy nhau (nét đứt).
+Nếu bắt đầu và kết thúc bằng nét liền, ít nhất một đầu đúng.
+Bước qua các ô hai số khả dĩ như bước trên đá. Một ô xác định thì ô kế cũng xác định.
+Nối tự do các đường hai chỗ và các ô hai số khả dĩ. Gần như mọi kỹ thuật trước đều nằm trong này.
+Bài này có các loại cánh và cá kiếm. Khi bí, chạm Gợi ý một lần để biết nhìn vào đâu rồi tự tìm.

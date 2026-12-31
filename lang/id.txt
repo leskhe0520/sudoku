@@ -1,0 +1,456 @@
+Sudoku
+Sudoku yang menjelaskan alasannya
+Kursus
+Arsip
+Baru
+Urungkan
+Ulangi
+Hapus
+Catatan
+Petunjuk
+Isi semua catatan
+Jeda
+Lanjut
+Dijeda
+Waktu juga berhenti.
+Lanjut bermain
+Tutup
+Tinjau
+Kirim soal ini
+Kirim soal sekarang
+Lihat solusi dan akhiri
+Ketuk lagi untuk mengakhiri
+Awal
+Kembali
+Berikut
+Akhir
+Cara saya
+Solusi contoh
+Pengaturan
+Aturan dan kontrol
+Bahasa
+Papan
+Kertas
+Papan tulis
+#o.check
+Tandai kesalahan langsung
+Sorot baris, kolom, kotak
+Sorot angka yang sama
+Bersihkan catatan otomatis
+Pilih angka dulu
+Tampilkan waktu
+Suara
+#rule1
+Setiap baris, kolom, dan kotak bergaris tebal memuat tiap angka tepat satu kali.
+Ketuk sel, lalu angka. Nyalakan Catatan untuk menulis kandidat kecil.
+Petunjuk mula-mula hanya menunjukkan ke mana melihat. Ketuk lagi untuk alasannya. R3C5 berarti baris 3, kolom 5.
+Diagonal: kedua diagonal juga memuat tiap angka sekali. Killer: jumlah tiap kurungan bertitik sama dengan angka di sudutnya, tanpa angka berulang.
+Papan ketik: panah untuk pindah, angka untuk mengisi, Shift+angka mencatat, N catatan, H petunjuk, Ctrl+Z urungkan.
+#k.
+Klasik
+Diagonal
+Killer
+Sudoku biasa dari 1 sampai 9.
+Papan kecil dengan 1 sampai 6. Cocok bersama anak.
+Kedua diagonal juga memuat 1 sampai 9.
+Tanpa angka awal. Diselesaikan dari jumlahnya.
+Tingkat {n}: {s}
+#lv1
+Langkah awal
+Pemula
+Mudah
+Sedang
+Lanjut
+Terampil
+Sulit
+Ahli
+Master
+Legenda
+Cukup lihat kotak
+Juga baris dan kolom
+Hitung kandidat
+Catat dan hapus
+Pasangan
+Tiga dan empat serangkai
+X-Wing, gedung, layang-layang
+Sayap, ikan todak
+Rantai panjang
+Coba dan buktikan
+#plays
+{n} selesai
+Terbaik {s}
+Soal hari ini
+Selesai dalam {s}
+{n} hari beruntun
+#own
+Bawa soal sendiri
+Salin dari koran atau buku. Permainan memeriksa apakah solusinya tunggal dan menilai tingkatnya.
+Dari foto
+Ketik sendiri
+Tempel 81 angka, 0 atau titik untuk kosong
+Buka
+#ph.wait
+Membaca foto…
+Papan tidak ditemukan. Foto tegak lurus dari atas dengan seluruh papan terlihat.
+Terbaca {n} angka. Bandingkan dengan foto dan perbaiki yang salah.
+Sel kuning belum pasti.
+Masukkan soal
+Salin angka ke papan. Setelah selesai, permainan memeriksa apakah solusinya tunggal.
+Periksa dan main
+Batal
+#e.len
+Perlu 81 angka. Sekarang ada {n}.
+Angka terlalu sedikit untuk solusi tunggal.
+Ada angka berulang dalam satu baris, kolom, atau kotak: {l}
+Papan ini tidak punya solusi. Periksa angkanya.
+Ada lebih dari satu solusi. Mungkin ada angka yang terlewat.
+Tidak ada sel kosong.
+Salah {n}
+#s.start
+Ketuk sel kosong lalu pilih angka.
+Pilih angka dulu, lalu ketuk selnya.
+Tersisa {n} sel.
+Untuk soal sulit, catat kandidatnya.
+{d}: sisa {n}.
+{d}: sudah lengkap.
+Soal ini selesai dalam {s}. Bisa lebih cepat?
+Soal ini sudah selesai.
+#h.fix
+Perbaiki dulu {d} di {c}. Tidak cocok dengan solusi.
+Catatan di {c} kekurangan angka yang diperlukan. “Isi semua catatan” akan memperbaikinya.
+Ini hanya menunjukkan ke mana melihat. Coba cari dulu sebelum melihat alasannya.
+Lihat di sini
+Lihat alasan
+Isikan
+Hapus dari catatan
+Sel biru adalah alasannya. Isi sel kuning.
+Isi sel kuning.
+Hijau dan biru adalah alasannya. Kandidat merah bisa dihapus.
+Masukkan angka merah, lalu yang biru menyusul sampai buntu.
+#f.win
+Selesai!
+Rekor baru!
+{t}, {s}.
+Tanpa satu kesalahan pun.
+Salah: {n}.
+Petunjuk: {n}.
+Pengirim butuh {s}.
+Rekor Anda {s}.
+#r.none
+Anda belum mengisi sel. Lihat solusi contoh.
+Sel paling lama: {s}. Ketuk di bawah.
+{c} = {d}, {s}.
+Itu salah.
+Diisi dengan petunjuk.
+Sel ini baru terlihat setelah kandidat dihapus.
+Saat itu ada sel yang lebih mudah.
+Selalu memakai teknik termudah, seluruhnya {n} langkah.
+Lengkap.
+Lama {s}
+Salah
+#sh.text
+Sudoku tingkat {n}.
+Saya butuh {s}.
+Tautan disalin. Tempel untuk mengirim.
+#b.list
+Soal Anda
+Belum ada. Saat ganti soal, yang belum selesai tersimpan di sini.
+soal sendiri
+Diakhiri dengan solusi
+Selesai, {s}
+Sisa {n}, {s}
+Catatan saya
+Tingkat
+Selesai
+Terbaik
+Rata-rata
+Sempurna
+Selesaikan soal pertama untuk memulai.
+#w.title
+Teknik yang perlu dilatih
+Setelah beberapa soal, teknik yang menghambat Anda muncul di sini.
+{n} petunjuk, {s} per sel
+Latihan
+Tambah ke layar utama
+Di Safari, ketuk Bagikan lalu “Tambah ke Layar Utama”.
+Di menu Chrome (⋮), pilih “Tambahkan ke layar utama”.
+Klik tombol pasang di kanan bilah alamat.
+#m
+Bersama
+Main bersama
+Nama saya
+Tamu
+Main dengan siapa pun yang membuka tautan ini. Tanpa daftar. Pindai kode untuk membuka.
+Salin tautan
+Kirim
+Masuk
+Keluar
+Undang
+#m.race
+Balapan
+Satu papan bersama
+Soal sama, papan masing-masing. Yang selesai dulu menang.
+Isi satu papan bersama. Semua langsung melihat tiap angka.
+Menghubungkan…
+Koneksi gagal. Coba jaringan lain. Masih terus dicoba.
+Menunggu orang lain. Kirim tautan lewat Undang.
+Ada {n} orang. Pilih “Baru” dan soal terbuka untuk semua.
+{n} orang bermain bersama.
+saya
+Pergi sebentar
+{s} selesai!
+Ayo main sudoku bersama
+#u.r
+Baris {n}
+Kolom {n}
+Kotak {n}
+Diagonal ↘
+Diagonal ↙
+{n} dtk
+{n} mnt
+#q.fs
+Sel terakhir
+Satu tempat di kotak
+Satu tempat di garis
+Kandidat tunggal
+Kombinasi kurungan
+Aturan 45
+Dari kotak ke garis
+Dari garis ke kotak
+Pasangan telanjang
+Pasangan tersembunyi
+Tiga serangkai telanjang
+Tiga serangkai tersembunyi
+Empat serangkai telanjang
+Empat serangkai tersembunyi
+#q.xw
+X-Wing
+Gedung pencakar langit
+Layang-layang
+XY-Wing
+XYZ-Wing
+W-Wing
+Ikan todak
+Persegi unik
+Ubur-ubur
+BUG+1
+Rantai X
+Rantai XY
+Rantai selang-seling
+Kontradiksi
+Cek solusi
+#n.fs
+{u}: tinggal satu sel kosong.
+{u}: tinggal satu sel kosong. Angka yang kurang adalah {d}.
+{u}: cari tempat untuk {d}.
+{u}: hanya {c} yang bisa diisi {d}.
+Sel kosong lain sudah melihat angka {d}.
+Sel lain melihat {d}, atau {d} sudah disingkirkan sebelumnya.
+{c}: hitung angka mana yang masih bisa.
+{c} hanya bisa {d}.
+Angka lain sudah ada di baris, kolom, atau kotaknya.
+Angka lain sudah ada atau sudah disingkirkan.
+#n.kc
+Kurungan {l} berjumlah {n}. Angka apa saja yang bisa?
+Kurungan {l} berjumlah {n}. Kombinasinya hanya {s}, angka lain tidak masuk.
+Kurungan {l} berjumlah {n}. Dengan kandidat di sekitarnya, ada angka yang tak pernah mencapai jumlah itu.
+Tiap baris, kolom, dan kotak berjumlah 45. Kurangi kurungan di {w}.
+{w}: jumlahnya {n}. Tanpa kurungan yang utuh di dalam, {l} harus berjumlah {s}.
+{w}: jumlahnya {n}. Kurangkan dari total kurungan yang menyentuhnya: bagian yang keluar, {l}, adalah {s}.
+#n.lk
+{u}: lihat di mana tempat {d} berkumpul.
+{u}: {d} hanya bisa di {l}, semuanya di {u2}. Sel lain di {u2} tidak mungkin {d}.
+{u}: cari dua sel dengan dua kandidat yang sama.
+{u}: cari {n} sel yang bersama-sama hanya punya {n} kandidat.
+{u}: {l} hanya bisa {D}. {n} sel ini menghabiskan angka itu, jadi sel lain yang melihat semuanya tidak bisa memuatnya.
+{u}: cari {n} angka yang hanya masuk ke {n} sel yang sama.
+{u}: {D} hanya bisa di {l}. {n} angka mengisi {n} sel, angka lain tidak masuk.
+#n.fr
+Lihat hanya {d}. Di {n} baris, tempatnya jatuh di kolom yang sama.
+Lihat hanya {d}. Di {n} kolom, tempatnya jatuh di baris yang sama.
+{w}: semua {d} jatuh di dalam {w2}. Masing-masing dapat satu, jadi sel lain di {w2} tidak mungkin {d}.
+Lihat hanya {d}. Ada dua garis sejajar yang hanya punya dua tempat.
+Lihat hanya {d}. Ada satu baris dan satu kolom yang hanya punya dua tempat.
+{d} punya dua tempat di {u} ({l}) dan dua di {u2} ({l2}). {c} dan {c2} saling melihat, jadi tidak mungkin keduanya {d}. Maka {c3} atau {c4} di ujung lain adalah {d}.
+#n.xy
+{c} hanya punya dua kandidat. Periksa sel dua kandidat yang dilihatnya.
+Jika {c} adalah {d}, {c2} adalah {d3}. Jika {c} adalah {d2}, {c3} adalah {d3}. Salah satunya {d3}, jadi sel yang melihat keduanya tidak mungkin {d3}.
+Bandingkan tiga kandidat {c} dengan sel dua kandidat yang dilihatnya.
+Jika {c} adalah {d}, {c2} adalah {d3}. Jika {d2}, {c3} adalah {d3}. Kalau bukan, {c} sendiri {d3}. Sel yang melihat ketiganya tidak mungkin {d3}.
+Dua sel hanya berisi {D}. Hubungkan lewat {d}.
+{u}: {d} ada di salah satu dari {l}. Jadi {c} dan {c2} tidak mungkin keduanya {d}, setidaknya satu adalah {d2}. Sel yang melihat keduanya tidak mungkin {d2}.
+#n.ur
+Cari empat sel membentuk persegi di dua kotak. Tiga punya kandidat yang sama.
+Tiga dari empat sel hanya punya {D}. Jika {c} juga, angkanya bisa ditukar dan ada dua solusi. Padahal hanya ada satu.
+Hampir semua sel kosong punya dua kandidat. Temukan yang punya tiga.
+Selain {c}, semua sel punya dua kandidat dan tiap angka muncul dua kali per garis. Tanpa {d} di sini, solusinya tidak tunggal.
+#n.sc
+Lihat hanya {d} dan hubungkan garis yang punya dua tempat.
+Melangkah di sel dua kandidat seperti di batu pijakan.
+Ikuti apa yang terjadi jika {c} bukan {d}.
+Jika {c} bukan {d}: {p}.
+Pada akhirnya tetap {d}, jadi {c} adalah {d}.
+Setidaknya satu dari dua ujung benar: {c} = {d} atau {c2} = {d2}.
+#n.try
+Andaikan {c} adalah {d} dan ikuti sel yang jelas.
+Dengan {d} di {c}, {n} sel menyusul, sampai tak ada yang masuk di {c2}.
+Dengan {d} di {c}, {n} sel menyusul, sampai {u} tak punya tempat untuk {d2}.
+Jadi {c} bukan {d}.
+{c} baru pasti jika tiap cabang diikuti sampai akhir.
+Tidak ada teknik yang langsung menyelesaikannya. Diselesaikan sampai akhir, {c} adalah {d}.
+#l.title
+Kursus sudoku
+Belajar sambil menyelesaikan di papan, dari sel pertama sampai rantai para ahli.
+Kembali ke soal saya
+Latihan per teknik
+Teknik yang lebih mudah sudah habis dipakai. Temukan teknik ini untuk maju.
+Daftar
+Mulai belajar: {s}
+Lanjut belajar: {s}
+Semua pelajaran selesai
+#l.stat
+Pelajaran {s}, latihan {t}
+Selesai
+Ulangi yang salah ({n})
+Mulai tingkat {n}
+Pelajaran ini selesai.
+Seluruh rangkaian selesai.
+Pelajaran berikut: {s}
+Selesai
+Lewati
+Lihat jawaban
+Benar.
+#l.game
+Main tingkat {n}
+Boleh dilewati dan kembali nanti.
+Anda pernah menyelesaikan tingkat {n}. Boleh main lagi.
+Teknik: {s}. Temukan satu kandidat yang bisa dihapus. Ketuk sel, lalu angkanya.
+Temukan satu sel yang pasti dan isi angkanya.
+#l.pick
+Ketuk sel, lalu {d}.
+Pilih sel kosong.
+{c} memang {d}, tetapi papan ini belum membuktikannya. Cari sel dengan alasan yang jelas.
+{d} tidak bisa di {c}.
+{c} tidak punya kandidat {d}.
+Jangan hapus {d} dari {c}. Itu jawabannya.
+Itu bisa dihapus, tetapi lewat “{s}”. Di sini, cari “{t}”.
+Belum ada alasan untuk menghapus {d} dari {c}.
+#sk.celadon
+Seladon
+Dancheong
+Kain perca Korea
+Sashiko
+Porselen biru
+Cap balok kayu
+Batik
+Kilim
+Zellige
+Papirus
+Marmer
+Mosaik
+Azulejo
+Tartan
+Rajut Nordik
+Kente
+Denim
+Papel picado
+Khokhloma
+Kain tapa
+#k.pic
+Gambar 4×4
+Isi tanpa mengulang hewan di baris, kolom, atau kotak. Tidak perlu mengenal angka.
+Pakai hewan sebagai ganti angka
+Pernah main sudoku?
+Baru pertama
+Sedikit
+Sudah mahir
+Berikutnya: {s}
+Bagus sekali, soal berikutnya naik satu tingkat.
+Soal berikutnya sedikit lebih mudah.
+Waktu
+Waktu terakhir di tingkat ini
+Kirim gambar
+Kurungan ini berjumlah {n}. Kombinasi tersisa: {s}
+Kurungan ini berjumlah {n}. Tersisa {m} kombinasi.
+{n} sel dipilih. Ketuk angka untuk mencatatnya di semua sel.
+Getar
+Pindahkan catatan
+Simpan catatan Anda ke berkas, atau muat dari perangkat lain untuk digabungkan.
+Simpan berkas
+Muat berkas
+Catatan digabungkan.
+Ini bukan berkas catatan sudoku.
+Papan berbeda setiap hari
+Usap papan untuk memilih beberapa sel dan mencatat sekaligus. Di papan ketik: Shift+panah.
+#home
+Beranda
+Menu
+Catatan
+Pilih soal
+Layar dan suara
+Cara bermain
+Kelola catatan
+Tentang
+Angka dan catatan lebih besar
+Kebijakan privasi
+Lisensi sumber terbuka
+Catatan hanya tersimpan di perangkat ini. Tanpa iklan, tanpa pelacakan.
+Hapus semua catatan
+Ketuk lagi untuk menghapus semuanya. Tidak bisa dibatalkan.
+Selesai
+Beruntun
+Waktu bermain
+{n} hari
+Soal saya
+Versi
+Mulai
+#course
+Langkah pertama
+Pelajari aturan dan isi sel satu per satu, tanpa catatan.
+Aturan dan sel pertama
+Isi sel kosong dengan 1 sampai 9. Setiap baris, kolom, dan kotak 3×3 bergaris tebal memuat tiap angka tepat satu kali. Tidak ada hitungan.
+Tidak perlu menebak. Soal yang baik punya satu solusi, dan selalu ada sel yang bisa disimpulkan. Jika buntu, petunjuk memberi tahu ke mana melihat dan mengapa.
+Cara termudah: pilih satu angka dan lihat satu kotak.
+Pilih satu angka dan periksa tiap sel kosong di kotak. Jika sudah ada di baris atau kolom yang sama, angka itu tidak bisa di situ.
+Singkirkan sampai tersisa satu sel. Itulah jawabannya.
+Mulailah dari angka yang sudah sering muncul. Angka kecil di bawah tiap tombol adalah sisanya.
+Jika kotak tidak memberi apa-apa lagi, lakukan hal yang sama pada baris dan kolom.
+Telusuri sel kosong pada garis itu, periksa kotak dan garis yang memotongnya.
+Sekarang kebalikannya: pilih satu sel dan hitung angka yang bisa masuk.
+Jika delapan angka sudah terlihat di baris, kolom, dan kotaknya, yang kesembilan adalah jawabannya. Lihat perpotongan garis yang hampir penuh.
+Cukup dengan yang sudah dipelajari. Boleh memakai petunjuk.
+Mencatat dan menghapus kandidat
+Saatnya mencatat. Alih-alih mengisi angka, kita menyingkirkannya.
+Mulai sekarang tulis kecil angka yang mungkin, yaitu kandidat. Nyalakan Catatan, atau pakai “Isi semua catatan” untuk sekaligus. Dengan terus menghapus, akan ada sel yang tinggal satu.
+Jika tempat suatu angka di kotak berada pada satu garis, sel pastinya belum diketahui, tetapi angka garis itu pasti di situ.
+Gagasan yang sama dibalik: semua tempat pada satu garis berada di satu kotak.
+Jika dua sel di satu garis atau kotak punya dua kandidat yang sama, kedua angka itu dibagi oleh mereka.
+Sekali lagi, di papan lain.
+Kali ini lihat angkanya, bukan selnya. Jika dua angka hanya masuk ke dua sel yang sama, kandidat lain di sana salah.
+Disebut tersembunyi karena tertutup kandidat lain.
+Tiga sel yang bersama-sama hanya punya tiga angka bekerja sama saja. Tidak perlu tiap sel memuat ketiganya.
+Ada juga tiga serangkai tersembunyi: tiga angka yang hanya masuk ke tiga sel.
+Pasangan sudah cukup untuk soal ini. Coba mulai dengan “Isi semua catatan”.
+Satu angka di seluruh papan
+Dengan melihat satu angka saja, garis yang berjauhan ternyata terhubung.
+Lihat satu angka. Jika di dua baris ia hanya bisa di dua kolom yang sama, tiap baris mendapat satu kolom.
+Letaknya mengikuti salah satu dari dua diagonal, dari situlah huruf X.
+Dua garis masing-masing punya dua tempat dan hanya satu ujung yang sejajar, seperti dua gedung beda tinggi.
+Tidak mungkin keduanya di sisi yang sejajar, jadi setidaknya satu ujung lain benar.
+Satu baris dan satu kolom dengan dua tempat bertemu di dalam satu kotak.
+X-Wing dengan tiga garis. Semua tempat di tiga garis muat dalam tiga garis yang memotongnya.
+Menghubungkan sel dua kandidat
+Sel dengan dua kandidat pasti salah satunya, jadi inilah petunjuk terbaik.
+Tiga sel dua kandidat berbagi tiga angka bergiliran. Sel tengah melihat dua lainnya.
+Papan lain. Perhatikan bahwa hasilnya sama apa pun isi sel tengah.
+Di sini sel tengah punya ketiga kandidat. Yang bisa dihapus hanya sel yang melihat ketiganya.
+Dua sel yang sama letaknya berjauhan, dan dua tempat satu angka menjadi jembatannya.
+Ini memakai janji solusi tunggal. Jika empat sel punya dua kandidat yang sama, isinya bisa ditukar dan solusinya jadi dua.
+Itu tidak mungkin, jadi sel keempat bukan salah satu dari dua angka itu.
+Mengikuti rantai panjang
+Rangkai langkah “jika bukan” untuk mengikat dua sel yang berjauhan.
+Gedung atau layang-layang yang lebih panjang. Selang-seling antara garis dua tempat (garis penuh) dan sel yang saling melihat (putus-putus).
+Jika mulai dan berakhir dengan garis penuh, setidaknya satu ujung benar.
+Lewati sel dua kandidat seperti batu pijakan. Begitu satu pasti, berikutnya juga pasti.
+Hubungkan bebas garis dua tempat dan sel dua kandidat. Hampir semua teknik tadi tercakup di sini.
+Di sini muncul sayap dan ikan todak. Jika buntu, ketuk Petunjuk sekali saja untuk tahu ke mana melihat, lalu cari sendiri.

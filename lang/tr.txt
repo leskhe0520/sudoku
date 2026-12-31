@@ -1,0 +1,456 @@
+Sudoku
+Nedenini açıklayan sudoku
+Dersler
+Arşiv
+Yeni
+Geri al
+Yinele
+Sil
+Notlar
+İpucu
+Notları doldur
+Duraklat
+Devam
+Duraklatıldı
+Saat de durdu.
+Oynamaya devam
+Kapat
+İncele
+Bu bulmacayı gönder
+Şimdiki bulmacayı gönder
+Çözümü göster ve bitir
+Bitirmek için tekrar dokun
+Baş
+Geri
+İleri
+Son
+Benim çözümüm
+Örnek çözüm
+Ayarlar
+Kurallar ve kullanım
+Dil
+Tahta
+Kâğıt
+Kara tahta
+#o.check
+Hataları hemen göster
+Satır, sütun, kutuyu vurgula
+Aynı rakamları vurgula
+Notları otomatik temizle
+Önce rakamı seç
+Saati göster
+Ses
+#rule1
+Her satır, sütun ve kalın çerçeveli kutu her rakamı tam bir kez içerir.
+Bir hücreye, sonra bir rakama dokun. Küçük adaylar yazmak için Notlar'ı aç.
+İpucu önce yalnızca nereye bakacağını gösterir. Nedeni için tekrar dokun. R3C5: 3. satır, 5. sütun.
+Çapraz: iki köşegen de her rakamı bir kez içerir. Killer: her noktalı kafesin toplamı köşesindeki sayıdır, içinde rakam tekrarlanmaz.
+Klavye: oklar gezinir, rakamlar yazar, Shift+rakam not alır, N notlar, H ipucu, Ctrl+Z geri al.
+#k.
+Klasik
+Çapraz
+Killer
+1'den 9'a bildiğimiz sudoku.
+1'den 6'ya küçük bir tahta. Çocuklarla çok uygun.
+İki köşegen de 1'den 9'a rakamları içerir.
+Başlangıç rakamı yok. Toplamlardan çözülür.
+Seviye {n}: {s}
+#lv1
+İlk adım
+Başlangıç
+Kolay
+Orta
+İleri
+Becerikli
+Zor
+Uzman
+Usta
+Efsane
+Kutular yeterli
+Satır ve sütunlar da
+Adayları say
+Yaz ve sil
+Çiftler
+Üçlüler ve dörtlüler
+X-Wing, gökdelen, uçurtma
+Kanatlar, kılıç balığı
+Uzun zincirler
+Dene ve gör
+#plays
+{n} çözüldü
+En iyi {s}
+Günün bulmacası
+{s} içinde çözüldü
+{n} gün üst üste
+#own
+Kendi bulmacanı getir
+Gazeteden ya da kitaptan aktar. Oyun tek çözüm olup olmadığına bakar ve seviyesini söyler.
+Fotoğraftan
+Elle gir
+81 rakam yapıştır, boşlar 0 ya da nokta
+Aç
+#ph.wait
+Fotoğraf okunuyor…
+Tahta bulunamadı. Tam üstten, bütün tahta görünecek şekilde çek.
+{n} rakam okundu. Fotoğrafla karşılaştırıp yanlışları düzelt.
+Sarı hücreler kesin değil.
+Bulmaca gir
+Rakamları tahtaya aktar. Bitince oyun tek çözüm olup olmadığına bakar.
+Kontrol et ve oyna
+Vazgeç
+#e.len
+81 rakam gerekli. Şu an {n} var.
+Tek çözüm için çok az rakam var.
+Aynı satır, sütun ya da kutuda tekrar eden rakam var: {l}
+Bu tahtanın çözümü yok. Rakamları kontrol et.
+Birden fazla çözüm var. Eksik rakam olabilir.
+Boş hücre yok.
+Hata {n}
+#s.start
+Boş bir hücreye dokun ve rakam seç.
+Önce rakamı seç, sonra hücrelere dokun.
+{n} hücre kaldı.
+Zor bulmacalarda adayları not al.
+{d}: {n} kaldı.
+{d}: hepsi yerinde.
+Bu bulmaca {s} içinde çözüldü. Geçebilir misin?
+Bu bulmaca çözüldü.
+#h.fix
+Önce {c} hücresindeki {d} rakamını düzelt. Çözüme uymuyor.
+{c} notlarında gerekli bir rakam eksik. “Notları doldur” bunu düzeltir.
+Bu yalnızca nereye bakacağını gösterir. Nedenine bakmadan önce kendin ara.
+Buraya bak
+Nedenini gör
+Böyle yaz
+Notlardan sil
+Mavi hücreler nedeni gösteriyor. Sarı hücreye yaz.
+Sarı hücreye yaz.
+Yeşil ve mavi nedeni gösteriyor. Kırmızı adaylar silinir.
+Kırmızı rakamı koyunca maviler sırayla gelir ve sonunda tıkanır.
+#f.win
+Çözüldü!
+Yeni rekor!
+{t}, {s}.
+Hiç hata yok.
+Hata: {n}.
+İpucu: {n}.
+Gönderen {s} içinde çözdü.
+En iyi süren {s}.
+#r.none
+Hiç hücre doldurmadın. Örnek çözüme bak.
+En uzun süren hücreler: {s}. Aşağıdan dokun.
+{c} = {d}, {s}.
+Bu bir hataydı.
+İpucuyla yazıldı.
+Bu hücre ancak adaylar silinince görünür.
+O anda daha kolay bir hücre vardı.
+Hep en kolay teknikle çözüldü, toplam {n} adım.
+Tamamlandı.
+Yavaş {s}
+Hata
+#sh.text
+Seviye {n} bir sudoku.
+Ben {s} içinde çözdüm.
+Bağlantı kopyalandı. Göndermek için yapıştır.
+#b.list
+Bulmacaların
+Henüz bir şey yok. Değiştirince yarım kalanlar burada durur.
+kendi bulmacam
+Çözüme bakılarak bitti
+Çözüldü, {s}
+{n} hücre kaldı, {s}
+Kayıtlarım
+Seviye
+Çözülen
+En iyi
+Ortalama
+Kusursuz
+Başlamak için ilk bulmacanı çöz.
+#w.title
+Çalışılacak teknikler
+Birkaç bulmacadan sonra seni yavaşlatan teknikler burada görünür.
+{n} ipucu, hücre başına {s}
+Çalış
+Ana ekrana ekle
+Safari'de Paylaş'a, sonra “Ana Ekrana Ekle”ye dokun.
+Chrome menüsünden (⋮) “Ana ekrana ekle”yi seç.
+Adres çubuğunun sağındaki yükle düğmesine bas.
+#m
+Birlikte
+Birlikte oyna
+Adım
+Konuk
+Bu bağlantıyı açanlarla oyna. Kayıt gerekmez. Açmak için kodu tarat.
+Bağlantıyı kopyala
+Gönder
+Katıl
+Ayrıl
+Davet et
+#m.race
+Yarış
+Tek tahta birlikte
+Aynı bulmaca, ayrı tahtalar. İlk bitiren kazanır.
+Tek tahtayı birlikte doldurun. Her rakamı herkes hemen görür.
+Bağlanıyor…
+Bağlantı kurulamıyor. Başka bir ağ dene. Denemeye devam ediliyor.
+Birini bekliyoruz. Davet et ile bağlantıyı gönder.
+{n} kişi burada. “Yeni” herkes için açılır.
+{n} kişi birlikte oynuyor.
+ben
+Burada değil
+{s} bitirdi!
+Birlikte sudoku çözelim
+#u.r
+{n}. satır
+{n}. sütun
+{n}. kutu
+Köşegen ↘
+Köşegen ↙
+{n} sn
+{n} dk
+#q.fs
+Son hücre
+Kutuda tek yer
+Hatta tek yer
+Tek aday
+Kafes kombinasyonları
+45 kuralı
+Kutudan hatta
+Hattan kutuya
+Açık çift
+Gizli çift
+Açık üçlü
+Gizli üçlü
+Açık dörtlü
+Gizli dörtlü
+#q.xw
+X-Wing
+Gökdelen
+Uçurtma
+XY-Wing
+XYZ-Wing
+W-Wing
+Kılıç balığı
+Tekil dikdörtgen
+Denizanası
+BUG+1
+X zinciri
+XY zinciri
+Almaşık zincir
+Çelişki
+Çözüme bakma
+#n.fs
+{u}: tek boş hücre kaldı.
+{u}: tek boş hücre var. Eksik rakam {d}.
+{u}: {d} için yer bul.
+{u}: {d} yalnızca {c} hücresine gelebilir.
+Diğer boş hücrelerin hepsi zaten bir {d} görüyor.
+Diğerleri bir {d} görüyor ya da {d} daha önce elendi.
+{c}: hangi rakamların gelebileceğini say.
+{c} yalnızca {d} olabilir.
+Diğer rakamlar satırında, sütununda ya da kutusunda zaten var.
+Diğer rakamlar zaten var ya da daha önce elendi.
+#n.kc
+{l} kafesinin toplamı {n}. Hangi rakamlar bunu verir?
+{l} kafesinin toplamı {n}. Olası kombinasyonlar yalnızca {s}, başka rakam olmaz.
+{l} kafesinin toplamı {n}. Çevredeki adaylarla bazı rakamlar bu toplama hiç ulaşamaz.
+Her satır, sütun ve kutunun toplamı 45'tir. Kafesleri çıkar: {w}.
+{w}: toplam {n}. Tamamen içeride kalan kafesler çıkınca {l} toplamı {s} olur.
+{w}: toplam {n}. Bunu dokunan kafeslerin toplamından çıkar: dışarı taşan {l}, {s} olur.
+#n.lk
+{u}: {d} için yerlerin nerede toplandığına bak.
+{u}: {d} yalnızca {l} hücrelerine gelebilir ve hepsi {u2} içinde. {u2} içindeki diğer hücreler {d} olamaz.
+{u}: aynı iki adayı olan iki hücre bul.
+{u}: birlikte yalnızca {n} adayı olan {n} hücre bul.
+{u}: {l} yalnızca {D} alabilir. Bu {n} hücre o rakamları tüketir, hepsini gören başka hücre onları alamaz.
+{u}: yalnızca aynı {n} hücreye gelebilen {n} rakam bul.
+{u}: {D} yalnızca {l} hücrelerine gelebilir. {n} rakam {n} hücreyi doldurur, başka rakam giremez.
+#n.fr
+Yalnızca {d} rakamına bak. {n} satırda yerleri aynı sütunlara düşüyor.
+Yalnızca {d} rakamına bak. {n} sütunda yerleri aynı satırlara düşüyor.
+{w}: her {d} şunların içine düşüyor: {w2}. Her birine bir tane gelir, bu yüzden oradaki ({w2}) diğer hücreler {d} olamaz.
+Yalnızca {d} rakamına bak. İki paralel hatta yalnızca ikişer yer var.
+Yalnızca {d} rakamına bak. Bir satır ve bir sütunda yalnızca ikişer yer var.
+{d} için {u} içinde iki yer ({l}), {u2} içinde iki yer ({l2}) var. {c} ile {c2} birbirini görür, ikisi birden {d} olamaz. Öyleyse öbür uçtaki {c3} ya da {c4}, {d} olmalı.
+#n.xy
+{c} hücresinin yalnızca iki adayı var. Gördüğü iki adaylı hücrelere bak.
+{c} = {d} ise {c2} = {d3}. {c} = {d2} ise {c3} = {d3}. Biri mutlaka {d3}, bu yüzden ikisini de gören hücre {d3} olamaz.
+{c} hücresinin üç adayını, gördüğü iki adaylı hücrelerle karşılaştır.
+{c} = {d} ise {c2} = {d3}. {d2} ise {c3} = {d3}. Değilse {c} kendisi {d3}. Üçünü de gören hücre {d3} olamaz.
+İki hücrede yalnızca {D} var. Onları {d} üzerinden bağla.
+{u}: {d} şunlardan birinde: {l}. Bu yüzden {c} ile {c2} birlikte {d} olamaz, en az biri {d2}. İkisini de gören hücre {d2} olamaz.
+#n.ur
+İki kutuya yayılan, dikdörtgen oluşturan dört hücre bul. Üçünün adayları aynı.
+Dört hücrenin üçünde yalnızca {D} var. {c} de öyle olsaydı rakamlar yer değiştirebilir, iki çözüm olurdu. Oysa tek çözüm var.
+Neredeyse her boş hücrede iki aday var. Üç adaylı olanı bul.
+{c} dışında her hücrede iki aday var ve her rakam her hatta iki kez geçiyor. Burada {d} olmazsa çözüm tek olmaz.
+#n.sc
+Yalnızca {d} rakamına bak ve iki yeri olan hatları bağla.
+İki adaylı hücrelerde, dere taşlarında yürür gibi ilerle.
+{c}, {d} değilse ne olacağını izle.
+{c}, {d} değilse: {p}.
+Yine de sonunda {d} oluyor, öyleyse {c} = {d}.
+İki uçtan en az biri doğru: {c} = {d} ya da {c2} = {d2}.
+#n.try
+{c} = {d} olduğunu varsay ve belli olan hücreleri izle.
+{c} hücresine {d} koyunca {n} hücre sırayla belli olur, sonunda {c2} için rakam kalmaz.
+{c} hücresine {d} koyunca {n} hücre sırayla belli olur, sonunda {u} içinde {d2} için yer kalmaz.
+Öyleyse {c}, {d} değil.
+{c} ancak her dal sonuna kadar izlenince belli olur.
+Bilinen hiçbir teknik bunu tek adımda çözmüyor. Sonuna kadar çözülünce {c} = {d}.
+#l.title
+Sudoku dersleri
+İlk hücreden ustaların zincirlerine kadar, tahtada çözerek öğren.
+Bulmacama dön
+Tekniğe göre alıştırma
+Daha kolay teknikler burada tükendi. İlerlemek için bu tekniği bul.
+Liste
+Öğrenmeye başla: {s}
+Devam et: {s}
+Bütün dersleri bitirdin
+#l.stat
+Dersler {s}, alıştırmalar {t}
+Bitti
+Yanlışları tekrar çöz ({n})
+Seviye {n} ve üstü
+Bu dersi bitirdin.
+Bütün seti çözdün.
+Sonraki ders: {s}
+Bitir
+Atla
+Cevabı göster
+Doğru.
+#l.game
+Seviye {n} oyna
+Atlayıp sonra dönebilirsin.
+Seviye {n} daha önce çözüldü. İstersen yine oyna.
+Teknik: {s}. Silinebilecek bir aday bul. Hücreye, sonra rakama dokun.
+Kesin olan bir hücre bul ve rakamı yaz.
+#l.pick
+Bir hücreye, sonra {d} rakamına dokun.
+Boş bir hücre seç.
+{c} gerçekten {d}, ama bu tahta bunu henüz kanıtlamıyor. Nedeni açık bir hücre bul.
+{d}, {c} hücresine gelmez.
+{c} hücresinde {d} adayı yok.
+{c} hücresinden {d} silme. Cevap o.
+Silinebilir, ama “{s}” ile. Burada “{t}” ara.
+{c} hücresinden {d} silmek için henüz neden yok.
+#sk.celadon
+Seladon
+Dancheong
+Kore kırkyaması
+Sashiko
+Mavi porselen
+Ahşap baskı
+Batik
+Kilim
+Zellij
+Papirüs
+Mermer
+Mozaik
+Azulejo
+Tartan
+İskandinav örgüsü
+Kente
+Kot
+Papel picado
+Hohloma
+Tapa kumaşı
+#k.pic
+Resimli 4×4
+Satır, sütun ve kutuda aynı hayvan tekrar etmesin. Sayıları bilmek gerekmez.
+Rakam yerine hayvanlar
+Daha önce sudoku oynadın mı?
+İlk kez
+Biraz
+İyi oynarım
+Sıradaki: {s}
+Çok iyi çözdün, sıradaki bir seviye yukarıda.
+Sıradaki biraz daha kolay.
+Süre
+Bu seviyedeki son süreler
+Resim gönder
+Bu kafesin toplamı {n}. Kalan kombinasyonlar: {s}
+Bu kafesin toplamı {n}. {m} kombinasyon kaldı.
+{n} hücre seçildi. Hepsine not almak için bir rakama dokun.
+Titreşim
+Kayıtları taşı
+Kayıtlarını dosyaya kaydet ya da başka cihazdan yükleyip birleştir.
+Dosyaya kaydet
+Dosya yükle
+Kayıtlar birleşti.
+Bu bir sudoku kayıt dosyası değil.
+Her gün farklı bir tahta
+Birden çok hücre seçip birlikte not almak için tahtada parmağını kaydır. Klavyede Shift+oklar.
+#home
+Ana sayfa
+Menü
+Kayıtlar
+Bulmaca seç
+Görüntü ve ses
+Oynanış
+Kayıtların
+Hakkında
+Daha büyük rakam ve notlar
+Gizlilik politikası
+Açık kaynak bildirimleri
+Kayıtların yalnızca bu cihazda kalır. Reklam yok, izleme yok.
+Bütün kayıtları sil
+Hepsini silmek için tekrar dokun. Geri alınamaz.
+Çözülen
+Seri
+Oyun süresi
+{n} gün
+Benimki
+Sürüm
+Başla
+#course
+İlk çözümler
+Kuralları öğren ve not almadan hücre hücre doldur.
+Kurallar ve ilk hücre
+Boş hücreleri 1'den 9'a doldur. Her satır, her sütun ve kalın çerçeveli her 3×3 kutu her rakamı tam bir kez içerir. Hesap yapılmaz.
+Tahmin gerekmez. İyi bir bulmacanın tek çözümü vardır ve çıkarılabilecek bir hücre hep bulunur. Takılınca ipucu nereye ve neden bakacağını gösterir.
+En kolay yol bir rakam seçip bir kutuya bakmaktır.
+Bir rakam seç ve kutudaki her boş hücreyi kontrol et. Rakam aynı satır ya da sütunda varsa oraya gelemez.
+Tek hücre kalana kadar ele. Cevap orasıdır.
+Tahtada çok geçen rakamlardan başla. Her tuşun altındaki küçük sayı kaç tane kaldığını gösterir.
+Kutulardan bir şey çıkmayınca aynısını satır ve sütunlarla yap.
+Hattaki boş hücreleri tek tek gez, kutusuna ve onu kesen hatta bak.
+Şimdi tersine: bir hücre seç ve hangi rakamların gelebileceğini say.
+Satır, sütun ve kutuda sekiz rakam görünüyorsa kalan rakam cevaptır. Neredeyse dolu hatların kesiştiği yerlere bak.
+Şimdiye kadar öğrendiklerinle çözülür. İpucu kullanabilirsin.
+Adayları yazıp silmek
+Notlara başlıyoruz. Rakam koymak yerine olmayanları eliyoruz.
+Bundan sonra olası rakamları, yani adayları, hücrelere küçük yaz. Notlar'ı aç ya da “Notları doldur” ile hepsini bir kerede yaz. Sildikçe bazı hücrelerde tek aday kalır.
+Bir rakamın kutudaki yerleri aynı hattaysa tam hücreyi bilmesen de o hattın rakamının burada olduğunu bilirsin.
+Aynı fikrin tersi: bir hattaki bütün yerler tek bir kutunun içinde.
+Bir hatta ya da kutuda iki hücrenin aynı iki adayı varsa bu rakamları o iki hücre paylaşır.
+Bir kez daha, başka bir tahtada.
+Bu kez hücrelere değil rakamlara bak. İki rakam yalnızca aynı iki hücreye gelebiliyorsa oradaki diğer adaylar yanlıştır.
+Diğer adaylar örttüğü için gizli denir.
+Birlikte yalnızca üç rakamı olan üç hücre de aynı işi görür. Her birinde üçünün de olması gerekmez.
+Gizli üçlüler de vardır: yalnızca üç hücreye gelebilen üç rakam.
+Bunun için çiftler yeterli. “Notları doldur” ile başlamayı dene.
+Bütün tahtada tek rakam
+Tek bir rakama bakınca uzak hatların bağlı olduğu görülür.
+Tek bir rakama bak. İki satırda yalnızca aynı iki sütuna gelebiliyorsa her satır bir sütun alır.
+Yerleşim iki çaprazdan biridir, X adı buradan gelir.
+İki hattın ikişer yeri var ve yalnızca bir ucu aynı hizada, boyları farklı iki bina gibi.
+Aynı hizadaki uçta ikisi birden olamaz, öyleyse öbür uçlardan en az biri doğrudur.
+İkişer yeri olan bir satır ile bir sütun aynı kutuda buluşur.
+Üç hatlı X-Wing. Üç hattın bütün yerleri, onları kesen üç hatta sığar.
+İki adaylı hücreleri bağlamak
+İki adaylı hücre ya biri ya öbürüdür, bu yüzden en iyi ipucudur.
+İki adaylı üç hücre üç rakamı sırayla paylaşır. Ortadaki öbür ikisini görür.
+Başka bir tahta. Ortadaki ne olursa olsun sonucun aynı kaldığını izle.
+Burada ortadaki hücrede üç aday da var. Yalnızca üçünü de gören hücrelerden silinir.
+Aynı iki hücre birbirinden uzak, bir rakamın iki yeri aralarında köprü kurar.
+Tek çözüm sözünü kullanır. Dört hücrenin de aynı iki adayı olsaydı yer değiştirebilir, iki çözüm olurdu.
+Bu olamaz, öyleyse dördüncü hücre bu iki rakamdan biri değildir.
+Uzun zincirleri izlemek
+“Değilse” adımlarını ekleyerek iki uzak hücreyi bağla.
+Daha uzun bir gökdelen ya da uçurtma. İki yeri olan hatlar (düz çizgi) ile birbirini gören hücreler (kesik çizgi) sırayla gelir.
+Düz çizgiyle başlayıp düz çizgiyle biterse uçlardan en az biri doğrudur.
+İki adaylı hücrelerde dere taşlarında yürür gibi ilerle. Biri belli olunca sonraki de belli olur.
+İki yeri olan hatları ve iki adaylı hücreleri serbestçe bağla. Önceki tekniklerin neredeyse hepsi bunun içinde.
+Burada kanatlar ve kılıç balığı çıkar. Takılırsan İpucu'na bir kez dokun, nereye bakacağını gör, sonra kendin bul.

@@ -1,0 +1,456 @@
+Sudoku
+Sudoku que explica el porqué
+Curso
+Archivo
+Nuevo
+Deshacer
+Rehacer
+Borrar
+Notas
+Pista
+Completar notas
+Pausa
+Seguir
+En pausa
+El reloj también está parado.
+Seguir jugando
+Cerrar
+Repasar
+Enviar este sudoku
+Enviar el sudoku actual
+Ver la solución y terminar
+Toca otra vez para terminar
+Inicio
+Atrás
+Sigue
+Final
+Mi solución
+Solución modelo
+Ajustes
+Reglas y controles
+Idioma
+Tablero
+Papel
+Pizarra
+#o.check
+Avisar de los errores al momento
+Resaltar fila, columna y caja
+Resaltar dígitos iguales
+Borrar notas automáticamente
+Elegir primero el dígito
+Mostrar el reloj
+Sonido
+#rule1
+Cada fila, columna y caja de borde grueso contiene cada dígito una sola vez.
+Toca una casilla y luego un dígito. Activa Notas para escribir candidatos pequeños.
+La pista dice primero dónde mirar. Toca otra vez para ver el motivo. R3C5 es fila 3, columna 5.
+Diagonal: las dos diagonales también tienen cada dígito una vez. Killer: cada jaula punteada suma el número de su esquina, sin repetir dígitos.
+Teclado: flechas para moverse, números para escribir, Mayús+número para notas, N notas, H pista, Ctrl+Z deshacer.
+#k.
+Clásico
+Diagonal
+Killer
+Sudoku normal del 1 al 9.
+Un tablero pequeño del 1 al 6. Ideal con niños.
+Las dos diagonales también llevan del 1 al 9.
+Sin dígitos iniciales. Se resuelve con las sumas.
+Nivel {n}: {s}
+#lv1
+Primeros pasos
+Principiante
+Fácil
+Medio
+Avanzado
+Hábil
+Difícil
+Experto
+Maestro
+Leyenda
+Basta con mirar las cajas
+También filas y columnas
+Contar los candidatos
+Anotar y borrar
+Parejas
+Tríos y cuartetos
+X-Wing, rascacielos, cometa
+Alas, pez espada
+Cadenas largas
+Probar y comprobar
+#plays
+{n} resueltos
+Récord {s}
+Sudoku del día
+Resuelto en {s}
+{n} días seguidos
+#own
+Trae tu propio sudoku
+Copia uno del periódico o de un libro. Se comprueba que la solución sea única y se indica el nivel.
+Con una foto
+Escribirlo
+Pega 81 dígitos, 0 o punto si está vacío
+Abrir
+#ph.wait
+Leyendo la foto…
+No encuentro el tablero. Haz la foto desde arriba y con el tablero entero.
+He leído {n} dígitos. Compáralos con la foto y corrige los errores.
+Las casillas amarillas son dudosas.
+Introducir un sudoku
+Copia los dígitos en el tablero. Al terminar se comprueba que la solución sea única.
+Comprobar y jugar
+Cancelar
+#e.len
+Hacen falta 81 dígitos. Ahora hay {n}.
+Hay muy pocos dígitos para una solución única.
+Hay dígitos repetidos en una fila, columna o caja: {l}
+Este tablero no tiene solución. Revisa los dígitos.
+Hay más de una solución. Mira si falta algún dígito.
+No hay casillas vacías.
+Errores {n}
+#s.start
+Toca una casilla vacía y elige un dígito.
+Elige primero un dígito y toca las casillas.
+Quedan {n} casillas.
+En los difíciles, anota los candidatos.
+{d}: quedan {n}.
+{d}: todos colocados.
+Este se resolvió en {s}. ¿Lo mejoras?
+Este sudoku ya está resuelto.
+#h.fix
+Primero corrige el {d} de {c}. No coincide con la solución.
+En las notas de {c} falta un dígito necesario. «Completar notas» lo arregla.
+Esto solo indica dónde mirar. Búscalo antes de ver el motivo.
+Mira aquí
+Ver el motivo
+Escribirlo
+Borrar de las notas
+Las casillas azules son el motivo. Escribe en la amarilla.
+Escribe en la casilla amarilla.
+Verde y azul son el motivo. Los candidatos rojos sobran.
+Al poner el dígito rojo salen los azules, hasta que falla.
+#f.win
+¡Resuelto!
+¡Nuevo récord!
+{t}, {s}.
+Sin un solo error.
+Errores: {n}.
+Pistas: {n}.
+Quien lo envió tardó {s}.
+Tu mejor tiempo es {s}.
+#r.none
+No has rellenado ninguna casilla. Mira la solución modelo.
+Tus casillas más lentas: {s}. Tócalas abajo.
+{c} = {d}, {s}.
+Era un error.
+Puesto con una pista.
+Esta casilla solo se ve tras borrar candidatos.
+En ese momento había una casilla más fácil.
+Resuelto siempre con la técnica más fácil, en {n} pasos.
+Completo.
+Lento {s}
+Error
+#sh.text
+Un sudoku de nivel {n}.
+Yo tardé {s}.
+Enlace copiado. Pégalo para enviarlo.
+#b.list
+Tus sudokus
+Aún no hay nada. Al cambiar, los que dejes a medias se guardan aquí.
+propio
+Terminado viendo la solución
+Resuelto, {s}
+Faltan {n}, {s}
+Mis récords
+Nivel
+Hechos
+Mejor
+Media
+Perfecto
+Resuelve el primero para empezar.
+#w.title
+Técnicas para practicar
+Tras unos cuantos sudokus, aquí verás qué técnicas te frenan.
+{n} pistas, {s} por casilla
+Practicar
+Añadir a pantalla de inicio
+En Safari, toca Compartir y «Añadir a pantalla de inicio».
+En el menú de Chrome (⋮), elige «Añadir a pantalla de inicio».
+Pulsa el botón de instalar a la derecha de la barra de direcciones.
+#m
+Juntos
+Jugar juntos
+Mi nombre
+Invitado
+Juega con quien abra este enlace. Sin registro. Escanea el código para abrirlo.
+Copiar enlace
+Enviar
+Entrar
+Salir
+Invitar
+#m.race
+Carrera
+Un tablero juntos
+El mismo sudoku, cada uno en su tablero. Gana quien acabe antes.
+Rellenad un tablero entre todos. Los dígitos se ven al instante.
+Conectando…
+La conexión falla. Prueba con otra red. Seguimos intentándolo.
+Esperando a alguien. Envía el enlace con Invitar.
+Hay {n} personas. Elige «Nuevo» y se abrirá para todos.
+{n} personas jugando juntas.
+yo
+Ausente
+¡{s} ha terminado!
+¿Hacemos un sudoku juntos?
+#u.r
+Fila {n}
+Columna {n}
+Caja {n}
+Diagonal ↘
+Diagonal ↙
+{n} s
+{n} min
+#q.fs
+Última casilla
+Único lugar en la caja
+Único lugar en la línea
+Candidato único
+Combinaciones de jaula
+Regla del 45
+De la caja a la línea
+De la línea a la caja
+Pareja desnuda
+Pareja oculta
+Trío desnudo
+Trío oculto
+Cuarteto desnudo
+Cuarteto oculto
+#q.xw
+X-Wing
+Rascacielos
+Cometa
+XY-Wing
+XYZ-Wing
+W-Wing
+Pez espada
+Rectángulo único
+Medusa
+BUG+1
+Cadena X
+Cadena XY
+Cadena alterna
+Contradicción
+Consulta de solución
+#n.fs
+{u}: solo queda una casilla vacía.
+{u}: queda una casilla vacía. Falta el {d}.
+{u}: busca el sitio del {d}.
+{u}: {c} es la única casilla para el {d}.
+Las demás casillas vacías ya ven un {d}.
+Las demás ven un {d}, o el {d} ya se descartó.
+{c}: cuenta qué dígitos caben todavía.
+{c} solo puede ser {d}.
+Los demás dígitos ya están en su fila, columna o caja.
+Los demás dígitos ya están o se descartaron antes.
+#n.kc
+La jaula {l} suma {n}. ¿Qué dígitos pueden dar esa suma?
+La jaula {l} suma {n}. Las únicas combinaciones son {s}; ningún otro dígito cabe.
+La jaula {l} suma {n}. Con los candidatos vecinos, algunos dígitos nunca llegan a esa suma.
+Cada fila, columna y caja suma 45. Resta las jaulas en {w}.
+{w}: el total es {n}. Sin las jaulas completas de dentro, {l} debe sumar {s}.
+{w}: el total es {n}. Réstalo a la suma de las jaulas que lo tocan: lo que sobresale, {l}, es {s}.
+#n.lk
+{u}: mira dónde se juntan los sitios del {d}.
+{u}: el {d} solo cabe en {l}, y todas están en {u2}. Las demás casillas de {u2} no pueden ser {d}.
+{u}: busca dos casillas con los mismos dos candidatos.
+{u}: busca {n} casillas que sumen solo {n} candidatos distintos.
+{u}: en {l} solo caben {D}. Esas {n} casillas gastan esos dígitos, así que ninguna otra que las vea todas puede tenerlos.
+{u}: busca {n} dígitos que solo quepan en las mismas {n} casillas.
+{u}: {D} solo caben en {l}. {n} dígitos llenan {n} casillas y no cabe nada más.
+#n.fr
+Mira solo el {d}. En {n} filas, sus sitios caen en las mismas columnas.
+Mira solo el {d}. En {n} columnas, sus sitios caen en las mismas filas.
+{w}: todos los {d} caen dentro de {w2}. Se reparten uno a uno, así que las demás casillas de {w2} no pueden ser {d}.
+Mira solo el {d}. Hay dos líneas paralelas con solo dos sitios.
+Mira solo el {d}. Hay una fila y una columna con solo dos sitios.
+El {d} tiene dos sitios en {u} ({l}) y dos en {u2} ({l2}). {c} y {c2} se ven y no pueden ser ambas {d}. Por eso {c3} o {c4}, en los extremos, es {d}.
+#n.xy
+{c} tiene solo dos candidatos. Mira las casillas de dos candidatos que ve.
+Si {c} es {d}, {c2} es {d3}. Si {c} es {d2}, {c3} es {d3}. Una de las dos es {d3}, así que quien vea ambas no puede ser {d3}.
+Compara los tres candidatos de {c} con las casillas de dos que ve.
+Si {c} es {d}, {c2} es {d3}. Si es {d2}, {c3} es {d3}. Si no, la propia {c} es {d3}. Quien vea las tres no puede ser {d3}.
+Dos casillas tienen solo {D}. Únelas con el {d}.
+{u}: el {d} está en una de {l}. Así {c} y {c2} no pueden ser ambas {d}, y al menos una es {d2}. Quien vea ambas no puede ser {d2}.
+#n.ur
+Busca cuatro casillas en rectángulo entre dos cajas. Tres tienen los mismos candidatos.
+Tres de las cuatro casillas tienen solo {D}. Si {c} también, los dígitos se podrían intercambiar y habría dos soluciones. Solo hay una.
+Casi todas las casillas tienen dos candidatos. Busca la que tiene tres.
+Salvo {c}, todas tienen dos candidatos y cada dígito sale dos veces por línea. Sin {d} aquí, la solución no sería única.
+#n.sc
+Mira solo el {d} y une las líneas que tienen dos sitios.
+Une las casillas de dos candidatos como piedras de un vado.
+Sigue lo que pasa si {c} no es {d}.
+Si {c} no es {d}: {p}.
+Aun así acaba siendo {d}, así que {c} es {d}.
+Al menos uno de los dos extremos es cierto: {c} = {d} o {c2} = {d2}.
+#n.try
+Supón que {c} es {d} y sigue las casillas obvias.
+Con {d} en {c} salen {n} casillas seguidas, hasta que en {c2} no cabe nada.
+Con {d} en {c} salen {n} casillas seguidas, hasta que {u} no tiene sitio para el {d2}.
+Por eso {c} no es {d}.
+{c} exige seguir cada rama hasta el final.
+Ninguna técnica conocida lo resuelve de una vez. Resuelto hasta el final, {c} es {d}.
+#l.title
+Curso de sudoku
+Aprende resolviendo en el tablero, desde la primera casilla hasta las cadenas de los expertos.
+Volver a mi sudoku
+Práctica por técnica
+Aquí ya se han usado las técnicas más fáciles. Encuentra esta para avanzar.
+Lista
+Empezar: {s}
+Continuar: {s}
+Has terminado todas las lecciones
+#l.stat
+Lecciones {s}, ejercicios {t}
+Hecha
+Repetir los fallados ({n})
+Desde el nivel {n}
+Has terminado esta lección.
+Has resuelto toda la serie.
+Siguiente lección: {s}
+Terminar
+Saltar
+Ver respuesta
+Correcto.
+#l.game
+Jugar nivel {n}
+Puedes saltarlo y volver más tarde.
+Ya has resuelto el nivel {n}. Puedes repetirlo.
+Técnica: {s}. Busca un candidato que se pueda borrar. Toca la casilla y luego el dígito.
+Busca una casilla segura y escribe el dígito.
+#l.pick
+Toca una casilla y luego {d}.
+Elige una casilla vacía.
+{c} es {d}, pero este tablero aún no lo demuestra. Busca una casilla con un motivo claro.
+El {d} no va en {c}.
+{c} no tiene el candidato {d}.
+No borres el {d} de {c}. Es la respuesta.
+Se puede borrar, pero por «{s}». Aquí busca «{t}».
+Aún no hay motivo para borrar el {d} de {c}.
+#sk.celadon
+Celadón
+Dancheong
+Retazos coreanos
+Sashiko
+Porcelana azul
+Estampado a mano
+Batik
+Kilim
+Zellige
+Papiro
+Mármol
+Mosaico
+Azulejo
+Tartán
+Punto nórdico
+Kente
+Vaquero
+Papel picado
+Jojlomá
+Tela tapa
+#k.pic
+Dibujos 4×4
+Rellena sin repetir animal en fila, columna o caja. No hace falta saber los números.
+Usar animales en vez de dígitos
+¿Has jugado al sudoku?
+Primera vez
+Un poco
+Se me da bien
+Siguiente: {s}
+Muy bien resuelto: el siguiente sube un nivel.
+El siguiente es un poco más fácil.
+Tiempo
+Tiempos recientes en este nivel
+Enviar imagen
+Esta jaula suma {n}. Combinaciones posibles: {s}
+Esta jaula suma {n}. Quedan {m} combinaciones.
+{n} casillas elegidas. Toca un dígito para anotarlo en todas.
+Vibración
+Llevar mis récords
+Guarda tus récords en un archivo o carga uno de otro dispositivo para unirlos.
+Guardar archivo
+Cargar archivo
+Récords unidos.
+No es un archivo de récords de sudoku.
+Un tablero distinto cada día
+Desliza el dedo por el tablero para elegir varias casillas y anotarlas a la vez. Con teclado, Mayús+flechas.
+#home
+Inicio
+Menú
+Récords
+Elegir sudoku
+Pantalla y sonido
+Forma de jugar
+Tus récords
+Información
+Dígitos y notas más grandes
+Política de privacidad
+Avisos de código abierto
+Tus récords se quedan en este dispositivo. Sin anuncios ni rastreo.
+Borrar todos los récords
+Toca otra vez para borrarlo todo. No se puede deshacer.
+Resueltos
+Racha
+Tiempo jugado
+{n} d
+El mío
+Versión
+Empezar
+#course
+Primeros pasos
+Aprende las reglas y rellena casilla a casilla, sin notas.
+Las reglas y la primera casilla
+Rellena las casillas con números del 1 al 9. Cada fila, cada columna y cada caja de 3×3 contiene cada dígito una sola vez. No hay que calcular.
+No hace falta adivinar. Un buen sudoku tiene una sola solución y siempre hay una casilla que se puede deducir. Si te atascas, la pista dice dónde mirar y por qué.
+Lo más fácil es elegir un dígito y mirar una caja.
+Elige un dígito y comprueba cada casilla vacía de la caja. Si ya está en la misma fila o columna, ahí no cabe.
+Descarta hasta que quede una. Esa es la respuesta.
+Empieza por los dígitos que más aparecen. El número pequeño bajo cada tecla indica cuántos faltan.
+Cuando las cajas no dan más, haz lo mismo con filas y columnas.
+Recorre las casillas vacías de la línea y mira la caja y la línea que la cruza.
+Ahora al revés: elige una casilla y cuenta qué dígitos caben.
+Si ya ves ocho dígitos entre su fila, columna y caja, el que falta es la respuesta. Mira donde se cruzan líneas casi llenas.
+Se resuelve con lo aprendido hasta ahora. Puedes usar pistas.
+Anotar y borrar candidatos
+Empiezan las notas. En vez de poner dígitos, los descartas.
+Desde aquí anota en pequeño los dígitos posibles, los candidatos. Activa Notas o usa «Completar notas» para hacerlo de una vez. Al ir borrando, alguna casilla se queda con uno.
+Si los sitios de un dígito en una caja están en una misma línea, no sabes la casilla exacta, pero sí que ese dígito de la línea está ahí.
+La misma idea al revés: todos los sitios de una línea están en una misma caja.
+Si dos casillas de una línea o caja tienen los mismos dos candidatos, esos dígitos se reparten entre ellas.
+Otra vez, en otro tablero.
+Ahora mira los dígitos, no las casillas. Si dos dígitos solo caben en las mismas dos casillas, los demás candidatos de ellas son falsos.
+Se llama oculta porque otros candidatos la tapan.
+Tres casillas que juntas solo tienen tres dígitos funcionan igual. No hace falta que cada una tenga los tres.
+También hay tríos ocultos: tres dígitos que solo caben en tres casillas.
+Con parejas basta para resolverlo. Prueba a empezar con «Completar notas».
+Un dígito en todo el tablero
+Mirando un solo dígito, líneas lejanas quedan conectadas.
+Mira un dígito. Si en dos filas solo cabe en las mismas dos columnas, cada fila ocupa una.
+La colocación es una de dos diagonales. De ahí la X.
+Dos líneas tienen dos sitios cada una y solo un extremo alineado, como dos edificios de distinta altura.
+No pueden ir ambos en el lado alineado, así que al menos un extremo opuesto es cierto.
+Una fila y una columna con dos sitios se encuentran dentro de una caja.
+Un X-Wing de tres líneas. Todos los sitios de tres líneas caben en tres líneas que las cruzan.
+Unir casillas de dos candidatos
+Una casilla con dos candidatos es una cosa o la otra: la mejor pista.
+Tres casillas de dos candidatos se reparten tres dígitos. La del medio ve a las otras dos.
+Otro tablero. Comprueba que el resultado es el mismo sea cual sea la del medio.
+Aquí la del medio tiene los tres candidatos. Solo se puede borrar donde se ven las tres.
+Dos casillas iguales están lejos y los dos sitios de un dígito hacen de puente.
+Usa la promesa de una única solución. Si cuatro casillas tuvieran los mismos dos candidatos, se podrían intercambiar y habría dos.
+Eso no puede ocurrir, así que la cuarta casilla no es ninguno de esos dígitos.
+Seguir cadenas largas
+Encadena «si no» para unir dos casillas lejanas.
+Un rascacielos o una cometa más largos. Alterna líneas con dos sitios (continua) y casillas que se ven (discontinua).
+Si empieza y acaba con línea continua, al menos un extremo es cierto.
+Avanza por las casillas de dos candidatos como por piedras. Al fijar una, se fija la siguiente.
+Une sin distinción líneas de dos sitios y casillas de dos candidatos. Casi todo lo anterior está aquí dentro.
+Salen alas y un pez espada. Si te atascas, pide una sola pista para ver dónde mirar y búscalo tú.

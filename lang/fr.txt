@@ -1,0 +1,456 @@
+Sudoku
+Le sudoku qui explique pourquoi
+Cours
+Grilles
+Nouveau
+Annuler
+Rétablir
+Effacer
+Notes
+Indice
+Remplir les notes
+Pause
+Reprendre
+En pause
+Le chrono est arrêté aussi.
+Continuer
+Fermer
+Revoir
+Envoyer cette grille
+Envoyer la grille en cours
+Voir la solution et finir
+Touchez encore pour finir
+Début
+Retour
+Suite
+Fin
+Ma résolution
+Résolution modèle
+Réglages
+Règles et commandes
+Langue
+Plateau
+Papier
+Ardoise
+#o.check
+Signaler les erreurs aussitôt
+Surligner ligne, colonne, bloc
+Surligner les mêmes chiffres
+Nettoyer les notes tout seul
+Choisir le chiffre d'abord
+Afficher le chrono
+Son
+#rule1
+Chaque ligne, colonne et bloc au trait épais contient chaque chiffre une seule fois.
+Touchez une case puis un chiffre. Activez Notes pour écrire de petits candidats.
+L'indice montre d'abord où regarder. Touchez encore pour la raison. R3C5 : ligne 3, colonne 5.
+Diagonale : les deux diagonales contiennent aussi chaque chiffre une fois. Killer : chaque cage pointillée a pour somme le nombre du coin, sans répétition.
+Clavier : flèches pour bouger, chiffres pour écrire, Maj+chiffre pour noter, N notes, H indice, Ctrl+Z annuler.
+#k.
+Classique
+Diagonale
+Killer
+Le sudoku habituel, de 1 à 9.
+Une petite grille de 1 à 6. Idéale avec les enfants.
+Les deux diagonales contiennent aussi 1 à 9.
+Aucun chiffre au départ. On part des sommes.
+Niveau {n} : {s}
+#lv1
+Premiers pas
+Débutant
+Facile
+Moyen
+Avancé
+Habile
+Difficile
+Expert
+Maître
+Légende
+Regarder les blocs suffit
+Lignes et colonnes aussi
+Compter les candidats
+Noter et effacer
+Paires
+Triplets et quadruplets
+X-Wing, gratte-ciel, cerf-volant
+Ailes, espadon
+Longues chaînes
+Essayer pour voir
+#plays
+{n} résolues
+Record {s}
+Grille du jour
+Résolue en {s}
+{n} jours de suite
+#own
+Apporter sa propre grille
+Copiez-en une d'un journal ou d'un livre. Le jeu vérifie que la solution est unique et donne le niveau.
+Par photo
+La saisir
+Collez 81 chiffres, 0 ou point si vide
+Ouvrir
+#ph.wait
+Lecture de la photo…
+Grille introuvable. Photographiez-la bien d'en haut et en entier.
+{n} chiffres lus. Comparez avec la photo et corrigez les erreurs.
+Les cases jaunes sont incertaines.
+Saisir une grille
+Recopiez les chiffres sur la grille. À la fin, le jeu vérifie que la solution est unique.
+Vérifier et jouer
+Annuler
+#e.len
+Il faut 81 chiffres. Il y en a {n}.
+Trop peu de chiffres pour une solution unique.
+Un chiffre se répète dans une ligne, une colonne ou un bloc : {l}
+Cette grille n'a pas de solution. Vérifiez les chiffres.
+Il y a plusieurs solutions. Manque-t-il un chiffre ?
+Il n'y a aucune case vide.
+Erreurs {n}
+#s.start
+Touchez une case vide et choisissez un chiffre.
+Choisissez d'abord un chiffre, puis touchez les cases.
+Encore {n} cases.
+Pour les grilles difficiles, notez les candidats.
+{d} : encore {n}.
+{d} : tous placés.
+Grille résolue en {s}. Ferez-vous mieux ?
+Cette grille est résolue.
+#h.fix
+Corrigez d'abord le {d} en {c}. Il ne correspond pas à la solution.
+Il manque un chiffre nécessaire dans les notes de {c}. « Remplir les notes » le répare.
+Voici seulement où regarder. Cherchez avant de voir la raison.
+Regardez ici
+Voir la raison
+L'écrire
+Effacer des notes
+Les cases bleues sont la raison. Écrivez dans la jaune.
+Écrivez dans la case jaune.
+Le vert et le bleu sont la raison. Les candidats rouges partent.
+Avec le chiffre rouge, les bleus s'enchaînent jusqu'au blocage.
+#f.win
+Résolu !
+Nouveau record !
+{t}, {s}.
+Aucune erreur.
+Erreurs : {n}.
+Indices : {n}.
+L'expéditeur a mis {s}.
+Votre record est {s}.
+#r.none
+Vous n'avez rempli aucune case. Voyez la résolution modèle.
+Vos cases les plus lentes : {s}. Touchez-les plus bas.
+{c} = {d}, {s}.
+C'était une erreur.
+Placé grâce à un indice.
+Cette case n'apparaît qu'après avoir effacé des candidats.
+Il y avait une case plus facile à ce moment-là.
+Résolu avec la technique la plus simple à chaque fois, en {n} étapes.
+Terminé.
+Lent {s}
+Erreur
+#sh.text
+Un sudoku de niveau {n}.
+J'ai mis {s}.
+Lien copié. Collez-le pour l'envoyer.
+#b.list
+Vos grilles
+Rien pour l'instant. Les grilles inachevées restent ici quand vous en changez.
+personnelle
+Finie avec la solution
+Résolue, {s}
+Reste {n}, {s}
+Mes records
+Niveau
+Faites
+Record
+Moyenne
+Parfait
+Résolvez une première grille pour commencer.
+#w.title
+Techniques à travailler
+Après quelques grilles, vous verrez ici celles qui vous ralentissent.
+{n} indices, {s} par case
+S'exercer
+Ajouter à l'écran d'accueil
+Dans Safari, touchez Partager, puis « Sur l'écran d'accueil ».
+Dans le menu de Chrome (⋮), choisissez « Ajouter à l'écran d'accueil ».
+Cliquez sur le bouton d'installation à droite de la barre d'adresse.
+#m
+À plusieurs
+Jouer ensemble
+Mon nom
+Invité
+Jouez avec ceux qui ouvrent ce lien. Sans inscription. Scannez le code pour l'ouvrir.
+Copier le lien
+Envoyer
+Entrer
+Quitter
+Inviter
+#m.race
+Course
+Une grille à plusieurs
+La même grille, chacun la sienne. Le premier qui finit gagne.
+Remplissez une seule grille ensemble. Chacun voit aussitôt les chiffres.
+Connexion…
+La connexion échoue. Essayez un autre réseau. Nouvel essai en cours.
+En attente. Envoyez le lien avec Inviter.
+{n} personnes sont là. « Nouveau » ouvre la grille pour tous.
+{n} personnes jouent ensemble.
+moi
+Absent
+{s} a terminé !
+On fait un sudoku ensemble ?
+#u.r
+Ligne {n}
+Colonne {n}
+Bloc {n}
+Diagonale ↘
+Diagonale ↙
+{n} s
+{n} min
+#q.fs
+Dernière case
+Place unique dans un bloc
+Place unique sur une ligne
+Candidat unique
+Combinaisons de cage
+Règle de 45
+Du bloc à la ligne
+De la ligne au bloc
+Paire nue
+Paire cachée
+Triplet nu
+Triplet caché
+Quadruplet nu
+Quadruplet caché
+#q.xw
+X-Wing
+Gratte-ciel
+Cerf-volant
+XY-Wing
+XYZ-Wing
+W-Wing
+Espadon
+Rectangle unique
+Méduse
+BUG+1
+Chaîne X
+Chaîne XY
+Chaîne alternée
+Contradiction
+Recours à la solution
+#n.fs
+{u} : il ne reste qu'une case vide.
+{u} : une seule case vide. Il manque le {d}.
+{u} : cherchez la place du {d}.
+{u} : {c} est la seule case possible pour le {d}.
+Les autres cases vides voient déjà un {d}.
+Les autres voient un {d}, ou le {d} y est déjà écarté.
+{c} : comptez les chiffres encore possibles.
+{c} ne peut être que {d}.
+Tous les autres chiffres sont déjà dans sa ligne, sa colonne ou son bloc.
+Les autres chiffres sont déjà là ou ont été écartés.
+#n.kc
+La cage {l} a pour somme {n}. Quels chiffres y arrivent ?
+La cage {l} a pour somme {n}. Seules combinaisons : {s}. Aucun autre chiffre ne va.
+La cage {l} a pour somme {n}. Vu les candidats voisins, certains chiffres n'atteignent jamais cette somme.
+Chaque ligne, colonne et bloc a pour somme 45. Retirez les cages dans {w}.
+{w} : le total est {n}. Sans les cages entièrement dedans, {l} doit valoir {s}.
+{w} : le total est {n}. Retirez-le de la somme des cages qui le touchent : ce qui dépasse, {l}, vaut {s}.
+#n.lk
+{u} : voyez où se regroupent les places du {d}.
+{u} : le {d} ne va que dans {l}, et ces cases sont toutes dans {u2}. Les autres cases de {u2} ne peuvent pas être {d}.
+{u} : cherchez deux cases ayant les deux mêmes candidats.
+{u} : cherchez {n} cases n'ayant que {n} candidats à elles toutes.
+{u} : dans {l}, seuls {D} sont possibles. Ces {n} cases épuisent ces chiffres : aucune case qui les voit toutes ne peut les avoir.
+{u} : cherchez {n} chiffres qui ne vont que dans les mêmes {n} cases.
+{u} : {D} ne vont que dans {l}. {n} chiffres remplissent {n} cases, rien d'autre n'y va.
+#n.fr
+Regardez seulement le {d}. Sur {n} lignes, ses places tombent dans les mêmes colonnes.
+Regardez seulement le {d}. Sur {n} colonnes, ses places tombent dans les mêmes lignes.
+{w} : tous les {d} tombent dans {w2}. Il y en a un pour chacune, donc les autres cases de {w2} ne peuvent pas être {d}.
+Regardez seulement le {d}. Deux lignes parallèles n'ont que deux places.
+Regardez seulement le {d}. Une ligne et une colonne n'ont que deux places.
+Le {d} a deux places dans {u} ({l}) et deux dans {u2} ({l2}). {c} et {c2} se voient et ne peuvent pas être {d} toutes les deux. Donc {c3} ou {c4}, aux extrémités, est {d}.
+#n.xy
+{c} n'a que deux candidats. Regardez les cases à deux candidats qu'elle voit.
+Si {c} est {d}, {c2} est {d3}. Si {c} est {d2}, {c3} est {d3}. L'une des deux est {d3} : une case qui voit les deux ne peut pas être {d3}.
+Comparez les trois candidats de {c} avec les cases à deux candidats qu'elle voit.
+Si {c} est {d}, {c2} est {d3}. Si c'est {d2}, {c3} est {d3}. Sinon {c} est {d3}. Une case qui voit les trois ne peut pas être {d3}.
+Deux cases n'ont que {D}. Reliez-les par le {d}.
+{u} : le {d} est dans l'une de {l}. Donc {c} et {c2} ne sont pas toutes deux {d}, et l'une au moins est {d2}. Une case qui voit les deux ne peut pas être {d2}.
+#n.ur
+Cherchez quatre cases en rectangle sur deux blocs. Trois ont les mêmes candidats.
+Trois des quatre cases n'ont que {D}. Si {c} aussi, les chiffres pourraient s'échanger et il y aurait deux solutions. Il n'y en a qu'une.
+Presque toutes les cases ont deux candidats. Trouvez celle qui en a trois.
+Sauf {c}, toutes ont deux candidats et chaque chiffre apparaît deux fois par ligne. Sans le {d} ici, la solution ne serait pas unique.
+#n.sc
+Regardez seulement le {d} et reliez les lignes à deux places.
+Reliez les cases à deux candidats comme des pierres de gué.
+Suivez ce qui se passe si {c} n'est pas {d}.
+Si {c} n'est pas {d} : {p}.
+On retombe quand même sur {d}, donc {c} est {d}.
+L'une au moins des deux extrémités est vraie : {c} = {d} ou {c2} = {d2}.
+#n.try
+Supposez que {c} est {d} et suivez les cases évidentes.
+Avec {d} en {c}, {n} cases s'enchaînent, puis plus rien ne va en {c2}.
+Avec {d} en {c}, {n} cases s'enchaînent, puis {u} n'a plus de place pour le {d2}.
+Donc {c} n'est pas {d}.
+{c} demande de suivre chaque branche jusqu'au bout.
+Aucune technique connue ne règle ceci d'un coup. Résolu jusqu'au bout, {c} est {d}.
+#l.title
+Cours de sudoku
+Apprenez en résolvant sur la grille, de la première case aux chaînes des experts.
+Retour à ma grille
+Exercices par technique
+Les techniques plus simples sont déjà épuisées ici. Trouvez celle-ci pour avancer.
+Liste
+Commencer : {s}
+Continuer : {s}
+Vous avez fini toutes les leçons
+#l.stat
+Leçons {s}, exercices {t}
+Faite
+Reprendre les ratés ({n})
+Dès le niveau {n}
+Vous avez fini cette leçon.
+Vous avez résolu toute la série.
+Leçon suivante : {s}
+Terminer
+Passer
+Voir la réponse
+Exact.
+#l.game
+Jouer le niveau {n}
+Vous pouvez passer et revenir plus tard.
+Vous avez déjà résolu le niveau {n}. Rejouez si vous voulez.
+Technique : {s}. Trouvez un candidat à effacer. Touchez la case, puis le chiffre.
+Trouvez une case certaine et écrivez le chiffre.
+#l.pick
+Touchez une case, puis {d}.
+Choisissez une case vide.
+{c} est bien {d}, mais cette grille ne le prouve pas encore. Cherchez une case dont la raison est claire.
+Le {d} ne va pas en {c}.
+{c} n'a pas de candidat {d}.
+N'effacez pas le {d} de {c}. C'est la réponse.
+On peut l'effacer, mais par « {s} ». Ici, cherchez « {t} ».
+Rien ne permet encore d'effacer le {d} de {c}.
+#sk.celadon
+Céladon
+Dancheong
+Patchwork coréen
+Sashiko
+Porcelaine bleue
+Impression au bloc
+Batik
+Kilim
+Zellige
+Papyrus
+Marbre
+Mosaïque
+Azulejo
+Tartan
+Tricot nordique
+Kente
+Denim
+Papel picado
+Khokhloma
+Étoffe tapa
+#k.pic
+Images 4×4
+Remplissez sans répéter un animal par ligne, colonne ou bloc. Inutile de connaître les chiffres.
+Des animaux à la place des chiffres
+Avez-vous déjà joué au sudoku ?
+Première fois
+Un peu
+Je suis à l'aise
+Suivante : {s}
+Bien joué : la suivante monte d'un niveau.
+La suivante est un peu plus facile.
+Temps
+Temps récents à ce niveau
+Envoyer l'image
+Cette cage a pour somme {n}. Combinaisons restantes : {s}
+Cette cage a pour somme {n}. Il reste {m} combinaisons.
+{n} cases choisies. Touchez un chiffre pour le noter partout.
+Vibration
+Transférer mes records
+Enregistrez vos records dans un fichier, ou chargez celui d'un autre appareil pour les réunir.
+Enregistrer
+Charger un fichier
+Records réunis.
+Ce n'est pas un fichier de records de sudoku.
+Un plateau différent chaque jour
+Glissez sur la grille pour choisir plusieurs cases et les noter d'un coup. Au clavier, Maj+flèches.
+#home
+Accueil
+Menu
+Records
+Choisir une grille
+Affichage et son
+Façon de jouer
+Vos records
+À propos
+Chiffres et notes plus grands
+Confidentialité
+Logiciels libres
+Vos records restent sur cet appareil. Ni publicité ni suivi.
+Effacer tous les records
+Touchez encore pour tout effacer. C'est définitif.
+Résolues
+Série
+Temps de jeu
+{n} j
+La mienne
+Version
+Commencer
+#course
+Premiers pas
+Apprenez les règles et remplissez case par case, sans notes.
+Les règles et la première case
+Remplissez les cases avec 1 à 9. Chaque ligne, chaque colonne et chaque bloc 3×3 contient chaque chiffre une seule fois. Il n'y a aucun calcul.
+Inutile de deviner. Une bonne grille n'a qu'une solution, et une case peut toujours se déduire. En cas de blocage, l'indice montre où regarder et pourquoi.
+Le plus simple est de choisir un chiffre et de regarder un bloc.
+Choisissez un chiffre et vérifiez chaque case vide du bloc. S'il est déjà dans la même ligne ou colonne, il n'y va pas.
+Écartez les cases jusqu'à n'en garder qu'une. C'est la réponse.
+Commencez par les chiffres déjà fréquents. Le petit nombre sous chaque touche indique combien il en reste.
+Quand les blocs ne donnent plus rien, faites de même avec les lignes et les colonnes.
+Parcourez les cases vides de la ligne en regardant leur bloc et la ligne qui les croise.
+À l'inverse, choisissez une case et comptez les chiffres possibles.
+Si huit chiffres sont visibles dans la ligne, la colonne et le bloc, le neuvième est la réponse. Regardez où se croisent des lignes presque pleines.
+Ce que vous avez appris suffit. Les indices sont permis.
+Noter et effacer des candidats
+Place aux notes. Au lieu de poser des chiffres, on les écarte.
+Désormais, écrivez en petit les chiffres possibles, les candidats. Activez Notes, ou « Remplir les notes » pour tout faire d'un coup. En effaçant, certaines cases n'en gardent qu'un.
+Si les places d'un chiffre dans un bloc sont sur une même ligne, on ignore la case exacte, mais ce chiffre de la ligne est forcément là.
+La même idée à l'envers : toutes les places d'une ligne sont dans un même bloc.
+Si deux cases d'une ligne ou d'un bloc ont les deux mêmes candidats, elles se partagent ces deux chiffres.
+Encore une fois, sur une autre grille.
+Regardez cette fois les chiffres. Si deux chiffres ne vont que dans les deux mêmes cases, les autres candidats de ces cases sont faux.
+On la dit cachée, car d'autres candidats la recouvrent.
+Trois cases qui n'ont à elles trois que trois chiffres marchent pareil. Chacune n'a pas besoin des trois.
+Il existe aussi des triplets cachés : trois chiffres qui ne vont que dans trois cases.
+Les paires suffisent ici. Essayez de commencer par « Remplir les notes ».
+Un chiffre sur toute la grille
+En ne regardant qu'un chiffre, des lignes éloignées se trouvent liées.
+Regardez un chiffre. S'il ne va, sur deux lignes, que dans les deux mêmes colonnes, chaque ligne en prend une.
+La position suit l'une des deux diagonales, d'où le X.
+Deux lignes ont deux places chacune et une seule extrémité alignée, comme deux tours de hauteurs différentes.
+Les deux ne peuvent être du côté aligné, donc l'une au moins des extrémités opposées est vraie.
+Une ligne et une colonne à deux places se rencontrent dans un bloc.
+Un X-Wing à trois lignes. Toutes les places de trois lignes tiennent dans trois lignes qui les croisent.
+Relier les cases à deux candidats
+Une case à deux candidats, c'est l'un ou l'autre : le meilleur point de départ.
+Trois cases à deux candidats se partagent trois chiffres. Celle du milieu voit les deux autres.
+Une autre grille. Voyez que le résultat est le même quelle que soit la case du milieu.
+Ici, la case du milieu a les trois candidats. On n'efface que là où l'on voit les trois.
+Deux cases identiques sont éloignées, et les deux places d'un chiffre font le pont.
+On utilise la promesse d'une solution unique. Quatre cases aux deux mêmes candidats pourraient s'échanger, et il y aurait deux solutions.
+Cela ne peut arriver, donc la quatrième case n'est aucun de ces deux chiffres.
+Suivre de longues chaînes
+On enchaîne des « sinon » pour relier deux cases éloignées.
+Un gratte-ciel ou un cerf-volant plus long. On alterne lignes à deux places (trait plein) et cases qui se voient (pointillé).
+Si la chaîne commence et finit par un trait plein, l'une au moins des extrémités est vraie.
+On avance sur les cases à deux candidats comme sur des pierres. L'une fixée, la suivante l'est aussi.
+On relie librement lignes à deux places et cases à deux candidats. Presque tout ce qui précède y est contenu.
+Ailes et espadon au programme. En cas de blocage, demandez un seul indice pour savoir où regarder, puis cherchez.

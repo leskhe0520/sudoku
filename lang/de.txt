@@ -1,0 +1,456 @@
+Sudoku
+Sudoku, das erklärt, warum
+Kurs
+Archiv
+Neu
+Zurück
+Vor
+Löschen
+Notizen
+Tipp
+Notizen füllen
+Pause
+Weiter
+Pause
+Auch die Uhr steht still.
+Weiterspielen
+Schließen
+Rückblick
+Dieses Rätsel senden
+Aktuelles Rätsel senden
+Lösung zeigen und beenden
+Zum Beenden nochmals tippen
+Anfang
+Zurück
+Weiter
+Ende
+Mein Weg
+Musterlösung
+Einstellungen
+Regeln und Bedienung
+Sprache
+Brett
+Papier
+Tafel
+#o.check
+Fehler sofort melden
+Zeile, Spalte, Block markieren
+Gleiche Ziffern markieren
+Notizen automatisch löschen
+Zuerst die Ziffer wählen
+Uhr anzeigen
+Ton
+#rule1
+Jede Zeile, Spalte und jeder dick umrandete Block enthält jede Ziffer genau einmal.
+Tippe auf ein Feld, dann auf eine Ziffer. Mit Notizen schreibst du kleine Kandidaten.
+Der Tipp zeigt zuerst nur, wo du schauen sollst. Nochmal tippen zeigt den Grund. R3C5 heißt Zeile 3, Spalte 5.
+Diagonal: Auch beide Diagonalen enthalten jede Ziffer einmal. Killer: Jeder gepunktete Käfig ergibt die Zahl in der Ecke, ohne doppelte Ziffern.
+Tastatur: Pfeile bewegen, Ziffern schreiben, Umschalt+Ziffer notiert, N Notizen, H Tipp, Strg+Z zurück.
+#k.
+Klassisch
+Diagonal
+Killer
+Das normale Sudoku von 1 bis 9.
+Ein kleines Brett von 1 bis 6. Schön mit Kindern.
+Auch beide Diagonalen enthalten 1 bis 9.
+Ohne Startziffern. Gelöst wird über die Summen.
+Stufe {n}: {s}
+#lv1
+Erste Schritte
+Einsteiger
+Leicht
+Mittel
+Knifflig
+Geübt
+Schwer
+Experte
+Meister
+Legende
+Blöcke genügen
+Auch Zeilen und Spalten
+Kandidaten zählen
+Notieren und löschen
+Paare
+Dreier und Vierer
+X-Wing, Hochhaus, Drachen
+Flügel, Schwertfisch
+Lange Ketten
+Einsetzen und prüfen
+#plays
+{n} gelöst
+Rekord {s}
+Rätsel des Tages
+Gelöst in {s}
+{n} Tage in Folge
+#own
+Eigenes Rätsel mitbringen
+Übertrage eins aus Zeitung oder Buch. Das Spiel prüft, ob die Lösung eindeutig ist, und nennt die Stufe.
+Per Foto
+Eintippen
+81 Ziffern einfügen, 0 oder Punkt für leer
+Öffnen
+#ph.wait
+Foto wird gelesen…
+Kein Gitter gefunden. Fotografiere gerade von oben, mit dem ganzen Gitter im Bild.
+{n} Ziffern gelesen. Vergleiche mit dem Foto und verbessere falsche Felder.
+Gelbe Felder sind unsicher.
+Rätsel eingeben
+Übertrage die Ziffern auf das Brett. Am Ende wird geprüft, ob die Lösung eindeutig ist.
+Prüfen und spielen
+Abbrechen
+#e.len
+Es braucht 81 Ziffern. Jetzt sind es {n}.
+Zu wenige Ziffern für eine eindeutige Lösung.
+Eine Ziffer steht doppelt in Zeile, Spalte oder Block: {l}
+Dieses Brett hat keine Lösung. Prüfe die Ziffern.
+Es gibt mehrere Lösungen. Fehlt eine Ziffer?
+Es gibt keine leeren Felder.
+Fehler {n}
+#s.start
+Tippe auf ein leeres Feld und wähle eine Ziffer.
+Wähle zuerst eine Ziffer, dann die Felder.
+Noch {n} Felder.
+Bei schweren Rätseln helfen notierte Kandidaten.
+{d}: noch {n}.
+{d}: alle gesetzt.
+Dieses Rätsel wurde in {s} gelöst. Schaffst du es schneller?
+Dieses Rätsel ist gelöst.
+#h.fix
+Verbessere zuerst die {d} in {c}. Sie passt nicht zur Lösung.
+In den Notizen von {c} fehlt eine nötige Ziffer. „Notizen füllen“ behebt das.
+Das zeigt nur, wo du schauen sollst. Such erst selbst, dann sieh dir den Grund an.
+Schau hier
+Grund zeigen
+So eintragen
+Aus Notizen löschen
+Die blauen Felder sind der Grund. Schreib ins gelbe Feld.
+Schreib ins gelbe Feld.
+Grün und Blau sind der Grund. Rote Kandidaten fallen weg.
+Mit der roten Ziffer folgen die blauen, bis es nicht mehr geht.
+#f.win
+Gelöst!
+Neuer Rekord!
+{t}, {s}.
+Kein einziger Fehler.
+Fehler: {n}.
+Tipps: {n}.
+Der Absender brauchte {s}.
+Deine Bestzeit ist {s}.
+#r.none
+Du hast kein Feld ausgefüllt. Sieh dir die Musterlösung an.
+Deine langsamsten Felder: {s}. Tippe sie unten an.
+{c} = {d}, {s}.
+Das war ein Fehler.
+Mit einem Tipp gesetzt.
+Dieses Feld zeigt sich erst, wenn Kandidaten gelöscht sind.
+In dem Moment gab es ein leichteres Feld.
+Immer mit der einfachsten Technik gelöst, in {n} Schritten.
+Fertig.
+Langsam {s}
+Fehler
+#sh.text
+Ein Sudoku der Stufe {n}.
+Ich habe {s} gebraucht.
+Link kopiert. Zum Senden einfügen.
+#b.list
+Deine Rätsel
+Noch nichts. Wenn du wechselst, bleiben angefangene Rätsel hier.
+eigenes
+Mit der Lösung beendet
+Gelöst, {s}
+Noch {n}, {s}
+Meine Rekorde
+Stufe
+Gelöst
+Beste
+Schnitt
+Fehlerfrei
+Löse dein erstes Rätsel, um zu beginnen.
+#w.title
+Techniken zum Üben
+Nach ein paar Rätseln siehst du hier, welche Techniken dich aufhalten.
+{n} Tipps, {s} je Feld
+Üben
+Zum Startbildschirm
+In Safari auf Teilen tippen, dann „Zum Home-Bildschirm“.
+Im Chrome-Menü (⋮) „Zum Startbildschirm hinzufügen“ wählen.
+Klicke rechts in der Adressleiste auf Installieren.
+#m
+Zusammen
+Zusammen spielen
+Mein Name
+Gast
+Spiele mit allen, die diesen Link öffnen. Ohne Anmeldung. Code scannen zum Öffnen.
+Link kopieren
+Senden
+Beitreten
+Verlassen
+Einladen
+#m.race
+Wettrennen
+Ein Brett zusammen
+Gleiches Rätsel, eigenes Brett. Wer zuerst fertig ist, gewinnt.
+Füllt ein Brett gemeinsam. Alle sehen jede Ziffer sofort.
+Verbinden…
+Die Verbindung klappt nicht. Versuche ein anderes Netz. Es wird weiter versucht.
+Warten auf andere. Sende den Link über Einladen.
+{n} Personen sind da. „Neu“ öffnet ein Rätsel für alle.
+{n} Personen spielen zusammen.
+ich
+Abwesend
+{s} ist fertig!
+Lass uns zusammen Sudoku spielen
+#u.r
+Zeile {n}
+Spalte {n}
+Block {n}
+Diagonale ↘
+Diagonale ↙
+{n} s
+{n} min
+#q.fs
+Letztes Feld
+Einziger Platz im Block
+Einziger Platz in der Reihe
+Einziger Kandidat
+Käfigkombinationen
+45er-Regel
+Block auf Reihe
+Reihe auf Block
+Nacktes Paar
+Verstecktes Paar
+Nackter Dreier
+Versteckter Dreier
+Nackter Vierer
+Versteckter Vierer
+#q.xw
+X-Wing
+Hochhaus
+Drachen
+XY-Wing
+XYZ-Wing
+W-Wing
+Schwertfisch
+Eindeutiges Rechteck
+Qualle
+BUG+1
+X-Kette
+XY-Kette
+Wechselkette
+Widerspruch
+Blick in die Lösung
+#n.fs
+{u}: nur noch ein leeres Feld.
+{u}: nur ein leeres Feld. Es fehlt die {d}.
+{u}: suche den Platz für die {d}.
+{u}: {c} ist das einzige Feld für die {d}.
+Alle anderen leeren Felder sehen schon eine {d}.
+Die anderen sehen eine {d}, oder die {d} ist dort schon ausgeschlossen.
+{c}: zähle, welche Ziffern noch passen.
+{c} kann nur {d} sein.
+Alle anderen Ziffern stehen schon in Zeile, Spalte oder Block.
+Die anderen Ziffern stehen schon da oder sind ausgeschlossen.
+#n.kc
+Der Käfig {l} ergibt {n}. Mit welchen Ziffern geht das?
+Der Käfig {l} ergibt {n}. Möglich ist nur {s}, andere Ziffern passen nicht.
+Der Käfig {l} ergibt {n}. Mit den Kandidaten ringsum erreichen manche Ziffern diese Summe nie.
+Jede Zeile, Spalte und jeder Block ergibt 45. Zieh die Käfige ab: {w}.
+{w}: die Summe ist {n}. Ohne die ganz enthaltenen Käfige muss {l} zusammen {s} ergeben.
+{w}: die Summe ist {n}. Zieh sie von allen berührten Käfigen ab: Was herausragt, {l}, ist {s}.
+#n.lk
+{u}: schau, wo sich die Plätze der {d} sammeln.
+{u}: die {d} passt nur in {l}, und alle liegen in {u2}. Die übrigen Felder von {u2} können nicht {d} sein.
+{u}: suche zwei Felder mit denselben zwei Kandidaten.
+{u}: suche {n} Felder mit zusammen nur {n} Kandidaten.
+{u}: in {l} passen nur {D}. Diese {n} Felder verbrauchen sie, also kann kein Feld, das alle sieht, sie haben.
+{u}: suche {n} Ziffern, die nur in dieselben {n} Felder passen.
+{u}: {D} passen nur in {l}. {n} Ziffern füllen {n} Felder, sonst passt dort nichts.
+#n.fr
+Sieh nur auf die {d}. In {n} Zeilen liegen ihre Plätze in denselben Spalten.
+Sieh nur auf die {d}. In {n} Spalten liegen ihre Plätze in denselben Zeilen.
+{w}: jede {d} liegt innerhalb von {w2}. Jede bekommt eine, also können die übrigen Felder von {w2} nicht {d} sein.
+Sieh nur auf die {d}. Zwei parallele Reihen haben nur zwei Plätze.
+Sieh nur auf die {d}. Eine Zeile und eine Spalte haben nur zwei Plätze.
+Die {d} hat zwei Plätze in {u} ({l}) und zwei in {u2} ({l2}). {c} und {c2} sehen sich und können nicht beide {d} sein. Also ist {c3} oder {c4} am anderen Ende {d}.
+#n.xy
+{c} hat nur zwei Kandidaten. Prüfe die Zweierfelder, die es sieht.
+Ist {c} {d}, dann ist {c2} {d3}. Ist {c} {d2}, dann ist {c3} {d3}. Eines davon ist also {d3}, und ein Feld, das beide sieht, kann nicht {d3} sein.
+Vergleiche die drei Kandidaten in {c} mit den Zweierfeldern, die es sieht.
+Ist {c} {d}, dann ist {c2} {d3}. Ist es {d2}, dann ist {c3} {d3}. Sonst ist {c} selbst {d3}. Ein Feld, das alle drei sieht, kann nicht {d3} sein.
+Zwei Felder haben nur {D}. Verbinde sie über die {d}.
+{u}: die {d} liegt in einem von {l}. Also sind {c} und {c2} nicht beide {d}, mindestens eines ist {d2}. Ein Feld, das beide sieht, kann nicht {d2} sein.
+#n.ur
+Suche vier Felder im Rechteck über zwei Blöcke. Drei haben dieselben Kandidaten.
+Drei der vier Felder haben nur {D}. Hätte {c} sie auch, könnte man die Ziffern tauschen, und es gäbe zwei Lösungen. Es gibt aber nur eine.
+Fast alle leeren Felder haben zwei Kandidaten. Finde das mit drei.
+Außer {c} haben alle zwei Kandidaten, und jede Ziffer kommt je Reihe zweimal vor. Ohne {d} hier wäre die Lösung nicht eindeutig.
+#n.sc
+Sieh nur auf die {d} und verbinde die Reihen mit zwei Plätzen.
+Geh über die Zweierfelder wie über Trittsteine.
+Verfolge, was passiert, wenn {c} nicht {d} ist.
+Wenn {c} nicht {d} ist: {p}.
+Trotzdem wird es am Ende {d}, also ist {c} {d}.
+Mindestens eines der beiden Enden stimmt: {c} = {d} oder {c2} = {d2}.
+#n.try
+Nimm an, {c} ist {d}, und folge den klaren Feldern.
+Mit {d} in {c} folgen {n} Felder, bis in {c2} nichts mehr passt.
+Mit {d} in {c} folgen {n} Felder, bis {u} keinen Platz mehr für die {d2} hat.
+Also ist {c} nicht {d}.
+{c} klärt sich erst, wenn man jeden Zweig zu Ende geht.
+Keine bekannte Technik löst das in einem Schritt. Zu Ende gerechnet ist {c} {d}.
+#l.title
+Sudoku-Kurs
+Lerne beim Lösen auf dem Brett, vom ersten Feld bis zu den Ketten der Profis.
+Zu meinem Rätsel
+Übungen nach Technik
+Einfachere Techniken sind hier schon ausgeschöpft. Finde diese, um weiterzukommen.
+Liste
+Beginnen: {s}
+Weitermachen: {s}
+Du hast alle Lektionen geschafft
+#l.stat
+Lektionen {s}, Übungen {t}
+Fertig
+Fehler wiederholen ({n})
+Ab Stufe {n}
+Du hast diese Lektion geschafft.
+Du hast die ganze Reihe gelöst.
+Nächste Lektion: {s}
+Fertig
+Auslassen
+Antwort zeigen
+Richtig.
+#l.game
+Stufe {n} spielen
+Du kannst das auslassen und später machen.
+Stufe {n} hast du schon gelöst. Spiel sie gern noch einmal.
+Technik: {s}. Finde einen Kandidaten, der wegfällt. Tippe auf das Feld, dann auf die Ziffer.
+Finde ein sicheres Feld und schreib die Ziffer.
+#l.pick
+Tippe auf ein Feld, dann auf {d}.
+Wähle ein leeres Feld.
+{c} ist {d}, aber dieses Brett beweist es noch nicht. Suche ein Feld mit klarem Grund.
+Die {d} passt nicht in {c}.
+{c} hat keinen Kandidaten {d}.
+Lösche die {d} nicht aus {c}. Sie ist die Antwort.
+Das fällt weg, aber durch „{s}“. Suche hier „{t}“.
+Noch spricht nichts dafür, die {d} aus {c} zu löschen.
+#sk.celadon
+Seladon
+Dancheong
+Koreanisches Patchwork
+Sashiko
+Blaues Porzellan
+Blockdruck
+Batik
+Kelim
+Zellige
+Papyrus
+Marmor
+Mosaik
+Azulejo
+Tartan
+Norwegerstrick
+Kente
+Jeans
+Papel picado
+Chochloma
+Tapa-Stoff
+#k.pic
+Bilder 4×4
+Kein Tier darf in Zeile, Spalte oder Block doppelt sein. Zahlen muss man nicht kennen.
+Tiere statt Ziffern
+Hast du schon Sudoku gespielt?
+Zum ersten Mal
+Ein bisschen
+Ich kann es gut
+Nächstes: {s}
+Gut gelöst: Das nächste ist eine Stufe höher.
+Das nächste ist etwas leichter.
+Zeit
+Letzte Zeiten auf dieser Stufe
+Bild senden
+Dieser Käfig ergibt {n}. Noch möglich: {s}
+Dieser Käfig ergibt {n}. Noch {m} Kombinationen.
+{n} Felder gewählt. Eine Ziffer tippen, um sie überall zu notieren.
+Vibration
+Rekorde mitnehmen
+Speichere deine Rekorde als Datei oder lade eine von einem anderen Gerät und füge sie zusammen.
+Als Datei speichern
+Datei laden
+Rekorde zusammengefügt.
+Das ist keine Sudoku-Rekorddatei.
+Jeden Tag ein anderes Brett
+Wische über das Brett, um mehrere Felder zu wählen und gemeinsam zu notieren. Tastatur: Umschalt+Pfeile.
+#home
+Start
+Menü
+Rekorde
+Rätsel wählen
+Anzeige und Ton
+Spielweise
+Deine Rekorde
+Info
+Größere Ziffern und Notizen
+Datenschutz
+Open-Source-Hinweise
+Deine Rekorde bleiben auf diesem Gerät. Keine Werbung, kein Tracking.
+Alle Rekorde löschen
+Nochmals tippen löscht alles. Das ist endgültig.
+Gelöst
+Serie
+Spielzeit
+{n} T
+Eigenes
+Version
+Los geht's
+#course
+Die ersten Schritte
+Lerne die Regeln und fülle Feld für Feld, ohne Notizen.
+Regeln und das erste Feld
+Fülle die leeren Felder mit 1 bis 9. Jede Zeile, jede Spalte und jeder 3×3-Block enthält jede Ziffer genau einmal. Gerechnet wird nicht.
+Raten ist nie nötig. Ein gutes Rätsel hat genau eine Lösung, und irgendein Feld lässt sich immer herleiten. Wenn du feststeckst, zeigt der Tipp, wo und warum.
+Am einfachsten wählst du eine Ziffer und schaust in einen Block.
+Wähle eine Ziffer und prüfe jedes leere Feld im Block. Steht sie schon in derselben Zeile oder Spalte, passt sie dort nicht.
+Schließe Felder aus, bis eines bleibt. Das ist die Antwort.
+Beginne mit häufigen Ziffern. Die kleine Zahl unter jeder Taste zeigt, wie viele noch fehlen.
+Wenn die Blöcke nichts mehr hergeben, mach dasselbe mit Zeilen und Spalten.
+Geh die leeren Felder der Reihe durch und prüfe jeweils Block und kreuzende Reihe.
+Jetzt umgekehrt: Wähle ein Feld und zähle, welche Ziffern passen.
+Stehen in Zeile, Spalte und Block schon acht Ziffern, ist die neunte die Antwort. Schau, wo sich fast volle Reihen kreuzen.
+Das bisher Gelernte reicht aus. Tipps sind erlaubt.
+Kandidaten notieren und löschen
+Jetzt kommen Notizen. Statt Ziffern zu setzen, schließt du sie aus.
+Ab hier schreibst du die möglichen Ziffern, die Kandidaten, klein in jedes Feld. Nutze Notizen oder „Notizen füllen“ für alle auf einmal. Beim Löschen bleibt in manchen Feldern nur einer übrig.
+Liegen die Plätze einer Ziffer im Block alle in einer Reihe, kennst du nicht das genaue Feld, aber die Ziffer dieser Reihe steckt dort.
+Dasselbe umgekehrt: Alle Plätze einer Reihe liegen in einem Block.
+Haben zwei Felder einer Reihe oder eines Blocks dieselben zwei Kandidaten, teilen sie sich diese Ziffern.
+Noch einmal auf einem anderen Brett.
+Schau diesmal auf die Ziffern. Passen zwei Ziffern nur in dieselben zwei Felder, sind deren andere Kandidaten falsch.
+Versteckt heißt es, weil andere Kandidaten es verdecken.
+Drei Felder mit zusammen nur drei Ziffern wirken genauso. Nicht jedes braucht alle drei.
+Es gibt auch versteckte Dreier: drei Ziffern, die nur in drei Felder passen.
+Paare genügen für dieses Rätsel. Beginne am besten mit „Notizen füllen“.
+Eine Ziffer auf dem ganzen Brett
+Sieht man nur eine Ziffer an, hängen weit entfernte Reihen zusammen.
+Sieh auf eine Ziffer. Passt sie in zwei Zeilen nur in dieselben zwei Spalten, bekommt jede Zeile eine davon.
+Die Lage ist eine von zwei Diagonalen, daher das X.
+Zwei Reihen haben je zwei Plätze, und nur ein Ende liegt auf gleicher Höhe, wie zwei verschieden hohe Häuser.
+Auf der gleichen Höhe können nicht beide stehen, also stimmt mindestens ein anderes Ende.
+Eine Zeile und eine Spalte mit je zwei Plätzen treffen sich in einem Block.
+Ein X-Wing mit drei Reihen. Alle Plätze dreier Reihen liegen in drei kreuzenden Reihen.
+Zweierfelder verbinden
+Ein Feld mit zwei Kandidaten ist das eine oder das andere: der beste Ansatz.
+Drei Zweierfelder teilen sich reihum drei Ziffern. Das mittlere sieht die beiden anderen.
+Ein anderes Brett. Verfolge, dass das Ergebnis gleich bleibt, egal was das mittlere ist.
+Hier hat das mittlere Feld alle drei Kandidaten. Löschen kannst du nur, wo man alle drei sieht.
+Zwei gleiche Felder liegen weit auseinander, und die zwei Plätze einer Ziffer bilden die Brücke.
+Das nutzt die Zusage einer einzigen Lösung. Hätten vier Felder nur dieselben zwei Kandidaten, könnte man tauschen und hätte zwei.
+Das kann nicht vorkommen, also ist das vierte Feld keine der beiden Ziffern.
+Lange Ketten verfolgen
+Mit „wenn nicht“ nach „wenn nicht“ verbindest du zwei ferne Felder.
+Ein längeres Hochhaus oder ein längerer Drachen. Reihen mit zwei Plätzen (durchgezogen) und Felder, die sich sehen (gestrichelt), wechseln sich ab.
+Beginnt und endet die Kette durchgezogen, stimmt mindestens ein Ende.
+Geh über Zweierfelder wie über Trittsteine. Steht eines fest, steht auch das nächste fest.
+Verbinde Reihen mit zwei Plätzen und Zweierfelder beliebig. Fast alles Bisherige steckt darin.
+Hier kommen Flügel und ein Schwertfisch vor. Wenn du feststeckst, tippe nur einmal auf Tipp und such dann selbst.

@@ -1,0 +1,30 @@
+plugins { id 'com.android.application' }
+
+// 판 번호는 웹과 같은 곳에서 읽는다
+def ver = (file('../../web/app.js').text =~ /VERSION='([\d.]+)'/)[0][1]
+def (a, b, c) = ver.tokenize('.')*.toInteger()
+
+android {
+    namespace 'io.github.leskhe0520.sudoku'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'io.github.leskhe0520.sudoku'
+        minSdk 24
+        targetSdk 35
+        versionCode a * 10000 + b * 100 + c
+        versionName ver
+    }
+    // 웹 화면을 그대로 넣는다. sw.js와 설치 정보는 앱에서 쓰지 않는다
+    sourceSets.main.assets.srcDirs = ["$buildDir/web"]
+    androidResources { ignoreAssetsPattern '!sw.js:!manifest-*.json:!.nojekyll' }
+    buildTypes { release { minifyEnabled false } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+
+tasks.register('copyWeb', Copy) { from '../../docs'; into "$buildDir/web" }
+preBuild.dependsOn 'copyWeb'
+
+dependencies {
+    implementation 'androidx.webkit:webkit:1.12.1'
+    implementation 'androidx.core:core:1.13.1'
+}

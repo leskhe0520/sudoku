@@ -1,0 +1,456 @@
+Sudoku
+Il sudoku che spiega il perché
+Corso
+Archivio
+Nuovo
+Annulla
+Ripeti
+Cancella
+Note
+Aiuto
+Riempi le note
+Pausa
+Riprendi
+In pausa
+Anche il tempo è fermo.
+Continua
+Chiudi
+Rivedi
+Invia questo sudoku
+Invia il sudoku attuale
+Vedi la soluzione e termina
+Tocca ancora per terminare
+Inizio
+Indietro
+Avanti
+Fine
+La mia soluzione
+Soluzione modello
+Impostazioni
+Regole e comandi
+Lingua
+Tavola
+Carta
+Lavagna
+#o.check
+Segnala subito gli errori
+Evidenzia riga, colonna, blocco
+Evidenzia cifre uguali
+Pulisci le note da solo
+Scegli prima la cifra
+Mostra il tempo
+Suono
+#rule1
+Ogni riga, colonna e blocco dal bordo spesso contiene ogni cifra una sola volta.
+Tocca una casella e poi una cifra. Attiva Note per scrivere piccoli candidati.
+L'aiuto mostra prima solo dove guardare. Tocca ancora per il motivo. R3C5 è riga 3, colonna 5.
+Diagonale: anche le due diagonali contengono ogni cifra una volta. Killer: ogni gabbia tratteggiata dà la somma scritta nell'angolo, senza cifre ripetute.
+Tastiera: frecce per muoversi, numeri per scrivere, Maiusc+numero per le note, N note, H aiuto, Ctrl+Z annulla.
+#k.
+Classico
+Diagonale
+Killer
+Il sudoku normale da 1 a 9.
+Una tavola piccola da 1 a 6. Ottima con i bambini.
+Anche le due diagonali contengono da 1 a 9.
+Nessuna cifra iniziale. Si parte dalle somme.
+Livello {n}: {s}
+#lv1
+Primi passi
+Principiante
+Facile
+Medio
+Avanzato
+Abile
+Difficile
+Esperto
+Maestro
+Leggenda
+Basta guardare i blocchi
+Anche righe e colonne
+Contare i candidati
+Annotare e cancellare
+Coppie
+Terzetti e quartetti
+X-Wing, grattacielo, aquilone
+Ali, pesce spada
+Catene lunghe
+Prova e verifica
+#plays
+{n} risolti
+Record {s}
+Sudoku del giorno
+Risolto in {s}
+{n} giorni di fila
+#own
+Porta il tuo sudoku
+Copiane uno da un giornale o un libro. Il gioco controlla che la soluzione sia unica e indica il livello.
+Da una foto
+Scrivilo
+Incolla 81 cifre, 0 o punto se vuota
+Apri
+#ph.wait
+Leggo la foto…
+Tavola non trovata. Fotografa dall'alto, con la tavola intera.
+Ho letto {n} cifre. Confronta con la foto e correggi gli errori.
+Le caselle gialle sono incerte.
+Inserisci un sudoku
+Copia le cifre sulla tavola. Alla fine il gioco controlla che la soluzione sia unica.
+Controlla e gioca
+Annulla
+#e.len
+Servono 81 cifre. Ora sono {n}.
+Troppo poche cifre per una soluzione unica.
+C'è una cifra ripetuta in una riga, colonna o blocco: {l}
+Questa tavola non ha soluzione. Controlla le cifre.
+C'è più di una soluzione. Manca forse una cifra?
+Non ci sono caselle vuote.
+Errori {n}
+#s.start
+Tocca una casella vuota e scegli una cifra.
+Scegli prima una cifra, poi tocca le caselle.
+Mancano {n} caselle.
+Per quelli difficili, annota i candidati.
+{d}: ne mancano {n}.
+{d}: tutti a posto.
+Questo è stato risolto in {s}. Sai fare meglio?
+Questo sudoku è risolto.
+#h.fix
+Correggi prima il {d} in {c}. Non corrisponde alla soluzione.
+Nelle note di {c} manca una cifra necessaria. «Riempi le note» sistema tutto.
+Questo mostra solo dove guardare. Cerca da te prima di vedere il motivo.
+Guarda qui
+Vedi il motivo
+Scrivi così
+Cancella dalle note
+Le caselle blu sono il motivo. Scrivi in quella gialla.
+Scrivi nella casella gialla.
+Verde e blu sono il motivo. I candidati rossi vanno via.
+Con la cifra rossa seguono quelle blu, finché si blocca.
+#f.win
+Risolto!
+Nuovo record!
+{t}, {s}.
+Nessun errore.
+Errori: {n}.
+Aiuti: {n}.
+Chi l'ha inviato ci ha messo {s}.
+Il tuo record è {s}.
+#r.none
+Non hai riempito nessuna casella. Guarda la soluzione modello.
+Le tue caselle più lente: {s}. Toccale qui sotto.
+{c} = {d}, {s}.
+Era un errore.
+Scritto con un aiuto.
+Questa casella si vede solo dopo aver tolto dei candidati.
+In quel momento c'era una casella più facile.
+Risolto sempre con la tecnica più semplice, in {n} passi.
+Completo.
+Lento {s}
+Errore
+#sh.text
+Un sudoku di livello {n}.
+Io ci ho messo {s}.
+Link copiato. Incollalo per inviarlo.
+#b.list
+I tuoi sudoku
+Ancora niente. Quando cambi, quelli a metà restano qui.
+personale
+Finito vedendo la soluzione
+Risolto, {s}
+Mancano {n}, {s}
+I miei record
+Livello
+Fatti
+Record
+Media
+Perfetti
+Risolvi il primo per iniziare.
+#w.title
+Tecniche da allenare
+Dopo qualche sudoku vedrai qui le tecniche che ti rallentano.
+{n} aiuti, {s} a casella
+Allenati
+Aggiungi alla schermata Home
+In Safari tocca Condividi e poi «Aggiungi alla schermata Home».
+Nel menu di Chrome (⋮) scegli «Aggiungi a schermata Home».
+Premi il pulsante di installazione a destra della barra degli indirizzi.
+#m
+Insieme
+Gioca insieme
+Il mio nome
+Ospite
+Gioca con chi apre questo link. Senza registrazione. Inquadra il codice per aprirlo.
+Copia link
+Invia
+Entra
+Esci
+Invita
+#m.race
+Gara
+Una tavola insieme
+Stesso sudoku, ognuno sulla sua tavola. Vince chi finisce prima.
+Riempite insieme una sola tavola. Tutti vedono subito ogni cifra.
+Connessione…
+La connessione non va. Prova un'altra rete. Continuo a provare.
+In attesa di qualcuno. Manda il link con Invita.
+Ci sono {n} persone. «Nuovo» apre il sudoku per tutti.
+{n} persone giocano insieme.
+io
+Assente
+{s} ha finito!
+Facciamo un sudoku insieme?
+#u.r
+Riga {n}
+Colonna {n}
+Blocco {n}
+Diagonale ↘
+Diagonale ↙
+{n} s
+{n} min
+#q.fs
+Ultima casella
+Posto unico nel blocco
+Posto unico nella linea
+Candidato unico
+Combinazioni di gabbia
+Regola del 45
+Dal blocco alla linea
+Dalla linea al blocco
+Coppia nuda
+Coppia nascosta
+Terzetto nudo
+Terzetto nascosto
+Quartetto nudo
+Quartetto nascosto
+#q.xw
+X-Wing
+Grattacielo
+Aquilone
+XY-Wing
+XYZ-Wing
+W-Wing
+Pesce spada
+Rettangolo unico
+Medusa
+BUG+1
+Catena X
+Catena XY
+Catena alternata
+Contraddizione
+Uso della soluzione
+#n.fs
+{u}: resta una sola casella vuota.
+{u}: una sola casella vuota. Manca il {d}.
+{u}: cerca il posto del {d}.
+{u}: {c} è l'unica casella per il {d}.
+Le altre caselle vuote vedono già un {d}.
+Le altre vedono un {d}, oppure il {d} è già stato escluso.
+{c}: conta quali cifre ci stanno ancora.
+{c} può essere solo {d}.
+Le altre cifre sono già nella riga, colonna o blocco.
+Le altre cifre ci sono già o sono state escluse.
+#n.kc
+La gabbia {l} dà {n}. Con quali cifre si ottiene?
+La gabbia {l} dà {n}. Le sole combinazioni sono {s}; nessun'altra cifra ci sta.
+La gabbia {l} dà {n}. Con i candidati vicini, alcune cifre non arrivano mai a quella somma.
+Ogni riga, colonna e blocco dà 45. Togli le gabbie in {w}.
+{w}: il totale è {n}. Tolte le gabbie tutte dentro, {l} deve dare {s}.
+{w}: il totale è {n}. Toglilo dalla somma delle gabbie che lo toccano: ciò che sporge, {l}, è {s}.
+#n.lk
+{u}: guarda dove si raccolgono i posti del {d}.
+{u}: il {d} sta solo in {l}, tutte in {u2}. Le altre caselle di {u2} non possono essere {d}.
+{u}: cerca due caselle con gli stessi due candidati.
+{u}: cerca {n} caselle che insieme abbiano solo {n} candidati.
+{u}: in {l} stanno solo {D}. Queste {n} caselle esauriscono quelle cifre, quindi nessun'altra che le vede tutte può averle.
+{u}: cerca {n} cifre che stanno solo nelle stesse {n} caselle.
+{u}: {D} stanno solo in {l}. {n} cifre riempiono {n} caselle, altro non ci sta.
+#n.fr
+Guarda solo il {d}. In {n} righe i suoi posti cadono nelle stesse colonne.
+Guarda solo il {d}. In {n} colonne i suoi posti cadono nelle stesse righe.
+{w}: tutti i {d} cadono dentro {w2}. Ce n'è uno per ciascuna, quindi le altre caselle di {w2} non possono essere {d}.
+Guarda solo il {d}. Due linee parallele hanno solo due posti.
+Guarda solo il {d}. Una riga e una colonna hanno solo due posti.
+Il {d} ha due posti in {u} ({l}) e due in {u2} ({l2}). {c} e {c2} si vedono e non possono essere entrambe {d}. Quindi {c3} o {c4}, agli estremi, è {d}.
+#n.xy
+{c} ha solo due candidati. Guarda le caselle a due candidati che vede.
+Se {c} è {d}, {c2} è {d3}. Se {c} è {d2}, {c3} è {d3}. Una delle due è {d3}, quindi chi le vede entrambe non può essere {d3}.
+Confronta i tre candidati di {c} con le caselle a due candidati che vede.
+Se {c} è {d}, {c2} è {d3}. Se è {d2}, {c3} è {d3}. Altrimenti {c} stessa è {d3}. Chi le vede tutte e tre non può essere {d3}.
+Due caselle hanno solo {D}. Collegale con il {d}.
+{u}: il {d} è in una di {l}. Quindi {c} e {c2} non sono entrambe {d}, e almeno una è {d2}. Chi le vede entrambe non può essere {d2}.
+#n.ur
+Cerca quattro caselle a rettangolo su due blocchi. Tre hanno gli stessi candidati.
+Tre delle quattro caselle hanno solo {D}. Se anche {c} li avesse, le cifre si potrebbero scambiare e le soluzioni sarebbero due. Ce n'è una sola.
+Quasi tutte le caselle hanno due candidati. Trova quella che ne ha tre.
+Tranne {c}, tutte hanno due candidati e ogni cifra compare due volte per linea. Senza il {d} qui, la soluzione non sarebbe unica.
+#n.sc
+Guarda solo il {d} e collega le linee con due posti.
+Passa sulle caselle a due candidati come su pietre in un ruscello.
+Segui che cosa succede se {c} non è {d}.
+Se {c} non è {d}: {p}.
+Alla fine diventa comunque {d}, quindi {c} è {d}.
+Almeno uno dei due estremi è vero: {c} = {d} oppure {c2} = {d2}.
+#n.try
+Supponi che {c} sia {d} e segui le caselle ovvie.
+Con {d} in {c} seguono {n} caselle, finché in {c2} non ci sta più nulla.
+Con {d} in {c} seguono {n} caselle, finché {u} non ha più posto per il {d2}.
+Quindi {c} non è {d}.
+{c} richiede di seguire ogni ramo fino in fondo.
+Nessuna tecnica nota lo risolve in un colpo. Risolto fino in fondo, {c} è {d}.
+#l.title
+Corso di sudoku
+Impara risolvendo sulla tavola, dalla prima casella alle catene degli esperti.
+Torna al mio sudoku
+Esercizi per tecnica
+Qui le tecniche più semplici sono già esaurite. Trova questa per andare avanti.
+Elenco
+Inizia: {s}
+Continua: {s}
+Hai finito tutte le lezioni
+#l.stat
+Lezioni {s}, esercizi {t}
+Fatta
+Ripeti quelli sbagliati ({n})
+Dal livello {n}
+Hai finito questa lezione.
+Hai risolto tutta la serie.
+Prossima lezione: {s}
+Finisci
+Salta
+Vedi risposta
+Esatto.
+#l.game
+Gioca livello {n}
+Puoi saltare e tornare più tardi.
+Hai già risolto il livello {n}. Rigioca se vuoi.
+Tecnica: {s}. Trova un candidato da cancellare. Tocca la casella, poi la cifra.
+Trova una casella sicura e scrivi la cifra.
+#l.pick
+Tocca una casella, poi {d}.
+Scegli una casella vuota.
+{c} è {d}, ma questa tavola non lo dimostra ancora. Cerca una casella dal motivo chiaro.
+Il {d} non va in {c}.
+{c} non ha il candidato {d}.
+Non cancellare il {d} da {c}. È la risposta.
+Si può cancellare, ma con «{s}». Qui cerca «{t}».
+Non c'è ancora motivo di cancellare il {d} da {c}.
+#sk.celadon
+Celadon
+Dancheong
+Patchwork coreano
+Sashiko
+Porcellana blu
+Stampa a blocchi
+Batik
+Kilim
+Zellige
+Papiro
+Marmo
+Mosaico
+Azulejo
+Tartan
+Maglia nordica
+Kente
+Jeans
+Papel picado
+Chochloma
+Tessuto tapa
+#k.pic
+Figure 4×4
+Riempi senza ripetere un animale in riga, colonna o blocco. Non serve conoscere i numeri.
+Animali al posto delle cifre
+Hai mai giocato a sudoku?
+Prima volta
+Un po'
+Sono bravo
+Prossimo: {s}
+Ben fatto: il prossimo sale di un livello.
+Il prossimo è un po' più facile.
+Tempo
+Tempi recenti a questo livello
+Invia immagine
+Questa gabbia dà {n}. Combinazioni rimaste: {s}
+Questa gabbia dà {n}. Restano {m} combinazioni.
+{n} caselle scelte. Tocca una cifra per annotarla in tutte.
+Vibrazione
+Porta i miei record
+Salva i record in un file o carica quello di un altro dispositivo per unirli.
+Salva file
+Carica file
+Record uniti.
+Non è un file di record di sudoku.
+Una tavola diversa ogni giorno
+Scorri sulla tavola per scegliere più caselle e annotarle insieme. Da tastiera, Maiusc+frecce.
+#home
+Home
+Menu
+Record
+Scegli un sudoku
+Schermo e suono
+Modo di giocare
+I tuoi record
+Informazioni
+Cifre e note più grandi
+Informativa sulla privacy
+Note open source
+I record restano su questo dispositivo. Niente pubblicità né tracciamento.
+Cancella tutti i record
+Tocca ancora per cancellare tutto. Non si può annullare.
+Risolti
+Serie
+Tempo di gioco
+{n} g
+Il mio
+Versione
+Inizia
+#course
+Primi passi
+Impara le regole e riempi una casella alla volta, senza note.
+Le regole e la prima casella
+Riempi le caselle con i numeri da 1 a 9. Ogni riga, ogni colonna e ogni blocco 3×3 contiene ogni cifra una sola volta. Non si fanno calcoli.
+Non serve indovinare. Un buon sudoku ha una sola soluzione e c'è sempre una casella che si può dedurre. Se ti blocchi, l'aiuto mostra dove guardare e perché.
+Il modo più facile è scegliere una cifra e guardare un blocco.
+Scegli una cifra e controlla ogni casella vuota del blocco. Se è già nella stessa riga o colonna, lì non ci sta.
+Escludi finché ne resta una. Quella è la risposta.
+Comincia dalle cifre più presenti. Il numerino sotto ogni tasto dice quante ne mancano.
+Quando i blocchi non danno altro, fai lo stesso con righe e colonne.
+Scorri le caselle vuote della linea e controlla il blocco e la linea che la incrocia.
+Ora al contrario: scegli una casella e conta quali cifre ci stanno.
+Se tra riga, colonna e blocco vedi già otto cifre, la nona è la risposta. Guarda dove si incrociano linee quasi piene.
+Basta ciò che hai imparato finora. Gli aiuti sono permessi.
+Annotare e cancellare candidati
+Si comincia con le note. Invece di mettere cifre, le escludi.
+Da qui annota in piccolo le cifre possibili, i candidati. Attiva Note, o usa «Riempi le note» per farlo in una volta. Cancellando, in qualche casella ne resta uno solo.
+Se i posti di una cifra in un blocco stanno sulla stessa linea, non sai la casella esatta, ma sai che quella cifra della linea è lì.
+La stessa idea al contrario: tutti i posti di una linea stanno in un solo blocco.
+Se due caselle di una linea o di un blocco hanno gli stessi due candidati, si dividono quelle cifre.
+Ancora una volta, su un'altra tavola.
+Ora guarda le cifre, non le caselle. Se due cifre stanno solo nelle stesse due caselle, gli altri candidati lì sono falsi.
+Si dice nascosta perché altri candidati la coprono.
+Tre caselle che insieme hanno solo tre cifre funzionano allo stesso modo. Non serve che ognuna le abbia tutte.
+Esistono anche terzetti nascosti: tre cifre che stanno solo in tre caselle.
+Le coppie bastano per risolverlo. Prova a iniziare con «Riempi le note».
+Una cifra su tutta la tavola
+Guardando una sola cifra, linee lontane risultano collegate.
+Guarda una cifra. Se in due righe sta solo nelle stesse due colonne, ogni riga ne prende una.
+La posizione è una di due diagonali: da qui la X.
+Due linee hanno due posti ciascuna e un solo estremo allineato, come due palazzi di altezza diversa.
+Non possono stare entrambi dal lato allineato, quindi almeno un estremo opposto è vero.
+Una riga e una colonna con due posti si incontrano dentro un blocco.
+Un X-Wing a tre linee. Tutti i posti di tre linee stanno in tre linee che le incrociano.
+Collegare caselle a due candidati
+Una casella con due candidati è l'uno o l'altro: il miglior indizio.
+Tre caselle a due candidati si dividono tre cifre. Quella centrale vede le altre due.
+Un'altra tavola. Nota che il risultato non cambia, qualunque sia quella centrale.
+Qui la casella centrale ha tutti e tre i candidati. Si cancella solo dove si vedono tutte e tre.
+Due caselle uguali sono lontane e i due posti di una cifra fanno da ponte.
+Usa la promessa di una soluzione unica. Quattro caselle con gli stessi due candidati si potrebbero scambiare, e le soluzioni sarebbero due.
+Non può succedere, quindi la quarta casella non è nessuna delle due cifre.
+Seguire catene lunghe
+Un «se no» dopo l'altro collega due caselle lontane.
+Un grattacielo o un aquilone più lungo. Si alternano linee con due posti (continua) e caselle che si vedono (tratteggiata).
+Se inizia e finisce con una linea continua, almeno un estremo è vero.
+Cammina sulle caselle a due candidati come su pietre. Fissata una, si fissa la prossima.
+Collega liberamente linee con due posti e caselle a due candidati. Quasi tutto ciò che precede è qui dentro.
+Qui compaiono ali e un pesce spada. Se ti blocchi, tocca Aiuto una volta sola per vedere dove guardare, poi cerca da te.

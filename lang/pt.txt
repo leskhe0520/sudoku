@@ -1,0 +1,456 @@
+Sudoku
+Sudoku que explica o porquê
+Curso
+Arquivo
+Novo
+Desfazer
+Refazer
+Apagar
+Notas
+Dica
+Preencher notas
+Pausar
+Voltar
+Em pausa
+O relógio também parou.
+Continuar jogando
+Fechar
+Rever
+Enviar este sudoku
+Enviar o sudoku atual
+Ver a solução e encerrar
+Toque de novo para encerrar
+Início
+Voltar
+Avançar
+Fim
+Minha solução
+Solução modelo
+Ajustes
+Regras e controles
+Idioma
+Tabuleiro
+Papel
+Lousa
+#o.check
+Avisar erros na hora
+Destacar linha, coluna e bloco
+Destacar dígitos iguais
+Apagar notas automaticamente
+Escolher o dígito primeiro
+Mostrar o relógio
+Som
+#rule1
+Cada linha, coluna e bloco de borda grossa contém cada dígito uma única vez.
+Toque numa casa e depois num dígito. Ative Notas para escrever candidatos pequenos.
+A dica primeiro mostra só onde olhar. Toque de novo para ver o motivo. R3C5 é linha 3, coluna 5.
+Diagonal: as duas diagonais também têm cada dígito uma vez. Killer: cada gaiola pontilhada soma o número do canto, sem repetir dígitos.
+Teclado: setas movem, números escrevem, Shift+número anota, N notas, H dica, Ctrl+Z desfaz.
+#k.
+Clássico
+Diagonal
+Killer
+Sudoku comum de 1 a 9.
+Um tabuleiro pequeno de 1 a 6. Ótimo com crianças.
+As duas diagonais também têm de 1 a 9.
+Sem dígitos iniciais. Resolva pelas somas.
+Nível {n}: {s}
+#lv1
+Primeiros passos
+Iniciante
+Fácil
+Médio
+Avançado
+Hábil
+Difícil
+Especialista
+Mestre
+Lenda
+Basta olhar os blocos
+Linhas e colunas também
+Contar os candidatos
+Anotar e apagar
+Pares
+Trios e quartetos
+X-Wing, arranha-céu, pipa
+Asas, peixe-espada
+Correntes longas
+Testar e conferir
+#plays
+{n} resolvidos
+Recorde {s}
+Sudoku do dia
+Resolvido em {s}
+{n} dias seguidos
+#own
+Traga seu próprio sudoku
+Copie um do jornal ou de um livro. O jogo confere se a solução é única e indica o nível.
+Por foto
+Digitar
+Cole 81 dígitos, 0 ou ponto para vazio
+Abrir
+#ph.wait
+Lendo a foto…
+Não encontrei o tabuleiro. Fotografe bem de cima, com o tabuleiro inteiro.
+Li {n} dígitos. Compare com a foto e corrija os errados.
+As casas amarelas são incertas.
+Inserir um sudoku
+Copie os dígitos para o tabuleiro. No fim o jogo confere se a solução é única.
+Conferir e jogar
+Cancelar
+#e.len
+São necessários 81 dígitos. Agora há {n}.
+Há poucos dígitos para uma solução única.
+Há dígitos repetidos numa linha, coluna ou bloco: {l}
+Este tabuleiro não tem solução. Confira os dígitos.
+Há mais de uma solução. Veja se falta algum dígito.
+Não há casas vazias.
+Erros {n}
+#s.start
+Toque numa casa vazia e escolha um dígito.
+Escolha primeiro o dígito e toque nas casas.
+Faltam {n} casas.
+Nos difíceis, anote os candidatos.
+{d}: faltam {n}.
+{d}: todos colocados.
+Este foi resolvido em {s}. Consegue superar?
+Este sudoku já está resolvido.
+#h.fix
+Primeiro corrija o {d} em {c}. Não bate com a solução.
+Falta um dígito necessário nas notas de {c}. “Preencher notas” resolve.
+Isto mostra só onde olhar. Tente achar antes de ver o motivo.
+Olhe aqui
+Ver o motivo
+Escrever
+Apagar das notas
+As casas azuis são o motivo. Escreva na amarela.
+Escreva na casa amarela.
+Verde e azul são o motivo. Os candidatos vermelhos saem.
+Com o dígito vermelho, os azuis se seguem até travar.
+#f.win
+Resolvido!
+Novo recorde!
+{t}, {s}.
+Nenhum erro.
+Erros: {n}.
+Dicas: {n}.
+Quem enviou levou {s}.
+Seu melhor tempo é {s}.
+#r.none
+Você não preencheu nenhuma casa. Veja a solução modelo.
+Suas casas mais lentas: {s}. Toque nelas abaixo.
+{c} = {d}, {s}.
+Foi um erro.
+Colocado com uma dica.
+Esta casa só aparece depois de apagar candidatos.
+Naquele momento havia uma casa mais fácil.
+Resolvido sempre com a técnica mais fácil, em {n} passos.
+Completo.
+Lento {s}
+Erro
+#sh.text
+Um sudoku de nível {n}.
+Eu levei {s}.
+Link copiado. Cole para enviar.
+#b.list
+Seus sudokus
+Nada ainda. Ao trocar, os que ficarem pela metade aparecem aqui.
+próprio
+Encerrado vendo a solução
+Resolvido, {s}
+Faltam {n}, {s}
+Meus recordes
+Nível
+Feitos
+Melhor
+Média
+Perfeito
+Resolva o primeiro para começar.
+#w.title
+Técnicas para praticar
+Depois de alguns sudokus, aqui aparecem as técnicas que mais travam você.
+{n} dicas, {s} por casa
+Praticar
+Adicionar à tela inicial
+No Safari, toque em Compartilhar e “Adicionar à Tela de Início”.
+No menu do Chrome (⋮), escolha “Adicionar à tela inicial”.
+Clique no botão de instalar à direita da barra de endereço.
+#m
+Juntos
+Jogar juntos
+Meu nome
+Convidado
+Jogue com quem abrir este link. Sem cadastro. Aponte a câmera para abrir.
+Copiar link
+Enviar
+Entrar
+Sair
+Convidar
+#m.race
+Corrida
+Um tabuleiro juntos
+O mesmo sudoku, cada um no seu. Vence quem terminar primeiro.
+Preencham um tabuleiro juntos. Os dígitos aparecem na hora para todos.
+Conectando…
+A conexão não está funcionando. Tente outra rede. Ainda tentando.
+Esperando alguém. Envie o link em Convidar.
+Há {n} pessoas. Escolha “Novo” e ele abre para todos.
+{n} pessoas jogando juntas.
+eu
+Ausente
+{s} terminou!
+Vamos fazer um sudoku juntos?
+#u.r
+Linha {n}
+Coluna {n}
+Bloco {n}
+Diagonal ↘
+Diagonal ↙
+{n} s
+{n} min
+#q.fs
+Última casa
+Lugar único no bloco
+Lugar único na linha
+Candidato único
+Combinações da gaiola
+Regra do 45
+Do bloco para a linha
+Da linha para o bloco
+Par nu
+Par oculto
+Trio nu
+Trio oculto
+Quarteto nu
+Quarteto oculto
+#q.xw
+X-Wing
+Arranha-céu
+Pipa
+XY-Wing
+XYZ-Wing
+W-Wing
+Peixe-espada
+Retângulo único
+Água-viva
+BUG+1
+Corrente X
+Corrente XY
+Corrente alternada
+Contradição
+Consulta à solução
+#n.fs
+{u}: só resta uma casa vazia.
+{u}: resta uma casa vazia. Falta o {d}.
+{u}: procure o lugar do {d}.
+{u}: {c} é a única casa para o {d}.
+As outras casas vazias já veem um {d}.
+As outras veem um {d}, ou o {d} já foi descartado.
+{c}: conte quais dígitos ainda cabem.
+{c} só pode ser {d}.
+Os outros dígitos já estão na linha, coluna ou bloco.
+Os outros dígitos já aparecem ou foram descartados.
+#n.kc
+A gaiola {l} soma {n}. Que dígitos dão essa soma?
+A gaiola {l} soma {n}. As únicas combinações são {s}; nenhum outro dígito cabe.
+A gaiola {l} soma {n}. Com os candidatos ao redor, alguns dígitos nunca chegam a essa soma.
+Cada linha, coluna e bloco soma 45. Subtraia as gaiolas em {w}.
+{w}: o total é {n}. Sem as gaiolas inteiras de dentro, {l} deve somar {s}.
+{w}: o total é {n}. Subtraia da soma das gaiolas que o tocam: o que sobra para fora, {l}, é {s}.
+#n.lk
+{u}: veja onde se juntam os lugares do {d}.
+{u}: o {d} só cabe em {l}, e todas ficam em {u2}. As outras casas de {u2} não podem ser {d}.
+{u}: procure duas casas com os mesmos dois candidatos.
+{u}: procure {n} casas que juntas tenham só {n} candidatos.
+{u}: em {l} só cabem {D}. Essas {n} casas gastam esses dígitos, então nenhuma outra que veja todas pode tê-los.
+{u}: procure {n} dígitos que só cabem nas mesmas {n} casas.
+{u}: {D} só cabem em {l}. {n} dígitos enchem {n} casas, e nada mais cabe ali.
+#n.fr
+Olhe só o {d}. Em {n} linhas, seus lugares caem nas mesmas colunas.
+Olhe só o {d}. Em {n} colunas, seus lugares caem nas mesmas linhas.
+{w}: todos os {d} caem dentro de {w2}. Fica um para cada, então as outras casas de {w2} não podem ser {d}.
+Olhe só o {d}. Há duas linhas paralelas com apenas dois lugares.
+Olhe só o {d}. Há uma linha e uma coluna com apenas dois lugares.
+O {d} tem dois lugares em {u} ({l}) e dois em {u2} ({l2}). {c} e {c2} se veem e não podem ser ambas {d}. Então {c3} ou {c4}, nas pontas, é {d}.
+#n.xy
+{c} tem só dois candidatos. Veja as casas de dois candidatos que ela enxerga.
+Se {c} é {d}, {c2} é {d3}. Se {c} é {d2}, {c3} é {d3}. Uma das duas é {d3}, então quem vê ambas não pode ser {d3}.
+Compare os três candidatos de {c} com as casas de dois que ela vê.
+Se {c} é {d}, {c2} é {d3}. Se é {d2}, {c3} é {d3}. Senão, a própria {c} é {d3}. Quem vê as três não pode ser {d3}.
+Duas casas têm só {D}. Ligue-as pelo {d}.
+{u}: o {d} está em uma de {l}. Assim {c} e {c2} não podem ser ambas {d}, e ao menos uma é {d2}. Quem vê ambas não pode ser {d2}.
+#n.ur
+Procure quatro casas em retângulo entre dois blocos. Três têm os mesmos candidatos.
+Três das quatro casas têm só {D}. Se {c} também tivesse, os dígitos poderiam trocar e haveria duas soluções. Só existe uma.
+Quase todas as casas têm dois candidatos. Ache a que tem três.
+Fora {c}, todas têm dois candidatos e cada dígito aparece duas vezes por linha. Sem o {d} aqui, a solução não seria única.
+#n.sc
+Olhe só o {d} e ligue as linhas que têm dois lugares.
+Ligue as casas de dois candidatos como pedras num riacho.
+Siga o que acontece se {c} não for {d}.
+Se {c} não é {d}: {p}.
+Mesmo assim acaba sendo {d}, então {c} é {d}.
+Ao menos uma das duas pontas é verdadeira: {c} = {d} ou {c2} = {d2}.
+#n.try
+Suponha que {c} é {d} e siga as casas óbvias.
+Com {d} em {c}, {n} casas se seguem até que nada cabe em {c2}.
+Com {d} em {c}, {n} casas se seguem até que {u} fica sem lugar para o {d2}.
+Então {c} não é {d}.
+{c} exige seguir cada caminho até o fim.
+Nenhuma técnica conhecida resolve isto de uma vez. Resolvido até o fim, {c} é {d}.
+#l.title
+Curso de sudoku
+Aprenda resolvendo no tabuleiro, da primeira casa às correntes dos especialistas.
+Voltar ao meu sudoku
+Prática por técnica
+As técnicas mais fáceis já foram usadas aqui. Encontre esta para avançar.
+Lista
+Começar: {s}
+Continuar: {s}
+Você terminou todas as lições
+#l.stat
+Lições {s}, exercícios {t}
+Feita
+Refazer os errados ({n})
+A partir do nível {n}
+Você terminou esta lição.
+Você resolveu a série toda.
+Próxima lição: {s}
+Terminar
+Pular
+Ver resposta
+Correto.
+#l.game
+Jogar nível {n}
+Pode pular e voltar depois.
+Você já resolveu o nível {n}. Pode jogar de novo.
+Técnica: {s}. Ache um candidato que possa ser apagado. Toque na casa e depois no dígito.
+Ache uma casa certa e escreva o dígito.
+#l.pick
+Toque numa casa e depois em {d}.
+Escolha uma casa vazia.
+{c} é {d}, mas este tabuleiro ainda não prova isso. Procure uma casa com motivo claro.
+O {d} não vai em {c}.
+{c} não tem o candidato {d}.
+Não apague o {d} de {c}. É a resposta.
+Pode ser apagado, mas por “{s}”. Aqui, procure “{t}”.
+Ainda não há motivo para apagar o {d} de {c}.
+#sk.celadon
+Celadon
+Dancheong
+Retalhos coreanos
+Sashiko
+Porcelana azul
+Estampa em bloco
+Batik
+Kilim
+Zellige
+Papiro
+Mármore
+Mosaico
+Azulejo
+Tartã
+Tricô nórdico
+Kente
+Jeans
+Papel picado
+Khokhloma
+Tecido tapa
+#k.pic
+Figuras 4×4
+Preencha sem repetir animal na linha, coluna ou bloco. Não precisa saber números.
+Usar animais em vez de dígitos
+Você já jogou sudoku?
+Primeira vez
+Um pouco
+Jogo bem
+Próximo: {s}
+Muito bem: o próximo sobe um nível.
+O próximo é um pouco mais fácil.
+Tempo
+Tempos recentes neste nível
+Enviar imagem
+Esta gaiola soma {n}. Combinações restantes: {s}
+Esta gaiola soma {n}. Restam {m} combinações.
+{n} casas escolhidas. Toque num dígito para anotar em todas.
+Vibração
+Levar meus recordes
+Salve seus recordes num arquivo ou carregue o de outro aparelho para juntar.
+Salvar arquivo
+Carregar arquivo
+Recordes unidos.
+Não é um arquivo de recordes do sudoku.
+Um tabuleiro diferente por dia
+Deslize pelo tabuleiro para escolher várias casas e anotar de uma vez. No teclado, Shift+setas.
+#home
+Início
+Menu
+Recordes
+Escolher sudoku
+Tela e som
+Modo de jogar
+Seus recordes
+Sobre
+Dígitos e notas maiores
+Política de privacidade
+Avisos de código aberto
+Seus recordes ficam neste aparelho. Sem anúncios nem rastreamento.
+Apagar todos os recordes
+Toque de novo para apagar tudo. Não dá para desfazer.
+Resolvidos
+Sequência
+Tempo jogado
+{n} d
+O meu
+Versão
+Começar
+#course
+Primeiros passos
+Aprenda as regras e preencha casa por casa, sem notas.
+As regras e a primeira casa
+Preencha as casas com 1 a 9. Cada linha, cada coluna e cada bloco 3×3 contém cada dígito uma única vez. Não há contas.
+Não é preciso adivinhar. Um bom sudoku tem uma só solução e sempre há uma casa que se pode deduzir. Se travar, a dica mostra onde olhar e por quê.
+O mais fácil é escolher um dígito e olhar um bloco.
+Escolha um dígito e confira cada casa vazia do bloco. Se ele já está na mesma linha ou coluna, ali não cabe.
+Descarte até sobrar uma. Essa é a resposta.
+Comece pelos dígitos que mais aparecem. O número pequeno sob cada tecla mostra quantos faltam.
+Quando os blocos não derem mais nada, faça o mesmo com linhas e colunas.
+Percorra as casas vazias da linha e confira o bloco e a linha que a cruza.
+Agora ao contrário: escolha uma casa e conte quais dígitos cabem.
+Se oito dígitos já aparecem na linha, coluna e bloco, o que falta é a resposta. Olhe onde se cruzam linhas quase cheias.
+Dá para resolver com o que você já aprendeu. Pode usar dicas.
+Anotar e apagar candidatos
+Começam as notas. Em vez de colocar dígitos, você os descarta.
+Daqui em diante, anote pequeno os dígitos possíveis, os candidatos. Ative Notas ou use “Preencher notas” para fazer tudo de uma vez. Apagando, algumas casas ficam com um só.
+Se os lugares de um dígito num bloco ficam na mesma linha, você não sabe a casa exata, mas sabe que o dígito dessa linha está ali.
+A mesma ideia ao contrário: todos os lugares de uma linha ficam num mesmo bloco.
+Se duas casas de uma linha ou bloco têm os mesmos dois candidatos, esses dígitos ficam com elas.
+Mais uma vez, em outro tabuleiro.
+Agora olhe os dígitos, não as casas. Se dois dígitos só cabem nas mesmas duas casas, os outros candidatos delas são falsos.
+Chama-se oculto porque outros candidatos o escondem.
+Três casas que juntas têm só três dígitos funcionam igual. Cada uma não precisa ter os três.
+Também há trios ocultos: três dígitos que só cabem em três casas.
+Pares bastam para resolver este. Tente começar com “Preencher notas”.
+Um dígito no tabuleiro todo
+Olhando um só dígito, linhas distantes se conectam.
+Olhe um dígito. Se em duas linhas ele só cabe nas mesmas duas colunas, cada linha fica com uma.
+A posição é uma de duas diagonais. Daí o X.
+Duas linhas têm dois lugares cada e só uma ponta alinhada, como prédios de alturas diferentes.
+Não podem estar ambos no lado alinhado, então ao menos uma ponta oposta é verdadeira.
+Uma linha e uma coluna com dois lugares se encontram dentro de um bloco.
+Um X-Wing com três linhas. Todos os lugares de três linhas cabem em três linhas que as cruzam.
+Ligar casas de dois candidatos
+Uma casa com dois candidatos é um ou outro: a melhor pista.
+Três casas de dois candidatos dividem três dígitos. A do meio vê as outras duas.
+Outro tabuleiro. Veja que o resultado é o mesmo, seja qual for a do meio.
+Aqui a do meio tem os três candidatos. Só dá para apagar onde se veem as três.
+Duas casas iguais estão longe, e os dois lugares de um dígito fazem a ponte.
+Usa a promessa de solução única. Se quatro casas tivessem os mesmos dois candidatos, poderiam trocar e haveria duas.
+Isso não pode acontecer, então a quarta casa não é nenhum desses dígitos.
+Seguir correntes longas
+Encadeie “se não for” para ligar duas casas distantes.
+Um arranha-céu ou uma pipa mais longos. Alterne linhas com dois lugares (cheia) e casas que se veem (tracejada).
+Se começa e termina com linha cheia, ao menos uma ponta é verdadeira.
+Ande pelas casas de dois candidatos como por pedras. Fixada uma, a próxima também se fixa.
+Ligue sem distinção linhas de dois lugares e casas de dois candidatos. Quase tudo o que veio antes está aqui.
+Aparecem asas e um peixe-espada. Se travar, peça uma só dica para ver onde olhar e ache você mesmo.
